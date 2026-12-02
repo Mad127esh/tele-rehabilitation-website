@@ -1,0 +1,4953 @@
+/* =========================================================
+   TELE-REHABILITATION SYSTEM
+   CLEANED STYLE SHEET
+   PART 1
+========================================================= */
+
+
+/* =========================================================
+   ROOT VARIABLES
+========================================================= */
+
+:root {
+    --primary-blue: #0B6FA4;
+    --secondary-teal: #16A6A1;
+    --health-green: #55B879;
+
+    --background: #F4FAFC;
+    --card-white: #FFFFFF;
+
+    --text-dark: #16324F;
+    --text-light: #5F7486;
+
+    --border-soft: #DCECF3;
+}
+
+
+/* =========================================================
+   GLOBAL RESET
+========================================================= */
+
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    margin: 0;
+    font-family:
+        "Segoe UI",
+        Arial,
+        sans-serif;
+
+    background: var(--background);
+    color: var(--text-dark);
+
+    line-height: 1.6;
+}
+
+
+/* =========================================================
+   GENERAL ELEMENTS
+========================================================= */
+
+button,
+input,
+select,
+textarea {
+    font-family: inherit;
+}
+
+button {
+    cursor: pointer;
+}
+
+img {
+    max-width: 100%;
+    height: auto;
+}
+
+a {
+    color: inherit;
+    text-decoration: none;
+}
+
+
+/* =========================================================
+   PAGE CONTAINER
+========================================================= */
+
+.container {
+    width: 100%;
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 0 20px;
+}
+
+
+/* =========================================================
+   NAVIGATION
+========================================================= */
+
+.navbar {
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+
+    width: 100%;
+
+    background: rgba(255, 255, 255, 0.96);
+
+    border-bottom: 1px solid var(--border-soft);
+
+    backdrop-filter: blur(12px);
+    -webkit-backdrop-filter: blur(12px);
+}
+
+.nav-container {
+    width: 100%;
+    max-width: 1200px;
+
+    min-height: 72px;
+
+    margin: 0 auto;
+    padding: 0 20px;
+
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 20px;
+}
+
+
+/* =========================================================
+   LOGO / BRAND
+========================================================= */
+
+.logo {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+
+    color: var(--primary-blue);
+
+    font-size: 1.15rem;
+    font-weight: 700;
+
+    white-space: nowrap;
+}
+
+.logo-icon {
+    width: 38px;
+    height: 38px;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    border-radius: 10px;
+
+    background:
+        linear-gradient(
+            135deg,
+            var(--primary-blue),
+            var(--secondary-teal)
+        );
+
+    color: #ffffff;
+
+    font-size: 1rem;
+    font-weight: 700;
+}
+
+.logo-text {
+    display: flex;
+    flex-direction: column;
+    line-height: 1.15;
+}
+
+.logo-title {
+    font-size: 1rem;
+    font-weight: 700;
+}
+
+.logo-subtitle {
+    color: var(--text-light);
+    font-size: 0.72rem;
+    font-weight: 500;
+}
+
+
+/* =========================================================
+   NAVIGATION LINKS
+========================================================= */
+
+.nav-links {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+
+    list-style: none;
+}
+
+.nav-links a {
+    display: inline-flex;
+    align-items: center;
+
+    min-height: 42px;
+    padding: 8px 14px;
+
+    border-radius: 10px;
+
+    color: var(--text-dark);
+
+    font-size: 0.92rem;
+    font-weight: 600;
+
+    transition:
+        background-color 0.2s ease,
+        color 0.2s ease,
+        transform 0.2s ease;
+}
+
+.nav-links a:hover {
+    color: var(--primary-blue);
+    background: #EAF6FA;
+}
+
+.nav-links a.active {
+    color: #ffffff;
+
+    background:
+        linear-gradient(
+            135deg,
+            var(--primary-blue),
+            var(--secondary-teal)
+        );
+
+    box-shadow:
+        0 6px 16px rgba(11, 111, 164, 0.18);
+}
+
+
+/* =========================================================
+   MAIN CONTENT
+========================================================= */
+
+main {
+    width: 100%;
+}
+
+main > section {
+    width: 100%;
+}
+
+
+/* =========================================================
+   HOME / HERO SECTION
+========================================================= */
+
+#home {
+    min-height: calc(100vh - 72px);
+
+    display: flex;
+    align-items: center;
+
+    padding: 70px 20px 60px;
+}
+
+.hero {
+    width: 100%;
+    max-width: 1200px;
+
+    margin: 0 auto;
+
+    display: grid;
+    grid-template-columns: 1.05fr 0.95fr;
+
+    align-items: center;
+
+    gap: 60px;
+}
+
+
+/* =========================================================
+   HERO TEXT
+========================================================= */
+
+.hero-content {
+    max-width: 650px;
+}
+
+.hero-badge {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+
+    padding: 8px 14px;
+
+    margin-bottom: 20px;
+
+    border: 1px solid #CDE7EF;
+    border-radius: 999px;
+
+    background: #EAF8FB;
+
+    color: var(--primary-blue);
+
+    font-size: 0.82rem;
+    font-weight: 700;
+}
+
+.hero-badge span {
+    width: 8px;
+    height: 8px;
+
+    border-radius: 50%;
+
+    background: var(--health-green);
+}
+
+.hero h1 {
+    margin-bottom: 20px;
+
+    color: var(--text-dark);
+
+    font-size: clamp(2.2rem, 5vw, 4rem);
+
+    line-height: 1.08;
+
+    font-weight: 800;
+
+    letter-spacing: -0.03em;
+}
+
+.hero h1 span {
+    color: var(--primary-blue);
+}
+
+.hero-description {
+    max-width: 600px;
+
+    margin-bottom: 30px;
+
+    color: var(--text-light);
+
+    font-size: 1.05rem;
+    line-height: 1.8;
+}
+
+
+/* =========================================================
+   HERO BUTTONS
+========================================================= */
+
+.hero-actions {
+    display: flex;
+    align-items: center;
+    flex-wrap: wrap;
+
+    gap: 12px;
+
+    margin-bottom: 30px;
+}
+
+.primary-button,
+.secondary-button {
+    min-height: 46px;
+
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+
+    padding: 11px 20px;
+
+    border-radius: 10px;
+
+    font-size: 0.92rem;
+    font-weight: 700;
+
+    transition:
+        transform 0.2s ease,
+        box-shadow 0.2s ease,
+        background-color 0.2s ease;
+}
+
+.primary-button {
+    border: 1px solid var(--primary-blue);
+
+    background: var(--primary-blue);
+
+    color: #ffffff;
+
+    box-shadow:
+        0 8px 20px rgba(11, 111, 164, 0.18);
+}
+
+.primary-button:hover {
+    transform: translateY(-2px);
+
+    box-shadow:
+        0 12px 25px rgba(11, 111, 164, 0.25);
+}
+
+.secondary-button {
+    border: 1px solid var(--border-soft);
+
+    background: #ffffff;
+
+    color: var(--primary-blue);
+}
+
+.secondary-button:hover {
+    transform: translateY(-2px);
+
+    background: #F0F9FC;
+
+    border-color: #BFDDE8;
+}
+
+
+/* =========================================================
+   HERO STATS
+========================================================= */
+
+.hero-stats {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 24px;
+}
+
+.hero-stat {
+    display: flex;
+    flex-direction: column;
+}
+
+.hero-stat strong {
+    color: var(--primary-blue);
+
+    font-size: 1.15rem;
+    font-weight: 800;
+}
+
+.hero-stat span {
+    color: var(--text-light);
+
+    font-size: 0.78rem;
+}
+
+
+/* =========================================================
+   HERO VISUAL
+========================================================= */
+
+.hero-visual {
+    min-height: 430px;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    position: relative;
+}
+
+.hero-card {
+    width: 100%;
+    max-width: 480px;
+
+    padding: 28px;
+
+    border: 1px solid var(--border-soft);
+    border-radius: 24px;
+
+    background:
+        linear-gradient(
+            145deg,
+            #FFFFFF 0%,
+            #F0FAFC 100%
+        );
+
+    box-shadow:
+        0 20px 55px rgba(11, 111, 164, 0.12);
+}
+
+
+/* =========================================================
+   HERO CARD HEADER
+========================================================= */
+
+.hero-card-header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+
+    margin-bottom: 22px;
+}
+
+.hero-card-title {
+    color: var(--text-dark);
+
+    font-size: 0.95rem;
+    font-weight: 800;
+}
+
+.status-badge {
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+
+    padding: 6px 10px;
+
+    border-radius: 999px;
+
+    background: #EAF8F0;
+
+    color: #338D59;
+
+    font-size: 0.72rem;
+    font-weight: 700;
+}
+
+.status-badge::before {
+    content: "";
+
+    width: 7px;
+    height: 7px;
+
+    border-radius: 50%;
+
+    background: var(--health-green);
+}
+
+
+/* =========================================================
+   HEALTH OVERVIEW CARD
+========================================================= */
+
+.health-overview {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+
+    gap: 12px;
+}
+
+.health-item {
+    min-height: 100px;
+
+    padding: 16px;
+
+    border: 1px solid var(--border-soft);
+    border-radius: 16px;
+
+    background: #ffffff;
+}
+
+.health-item-label {
+    margin-bottom: 6px;
+
+    color: var(--text-light);
+
+    font-size: 0.72rem;
+    font-weight: 600;
+}
+
+.health-item-value {
+    color: var(--text-dark);
+
+    font-size: 1rem;
+    font-weight: 800;
+}
+
+.health-item-info {
+    margin-top: 5px;
+
+    color: var(--text-light);
+
+    font-size: 0.7rem;
+}
+
+
+/* =========================================================
+   GENERAL SECTION
+========================================================= */
+
+.section {
+    width: 100%;
+
+    max-width: 1200px;
+
+    margin: 0 auto;
+
+    padding: 80px 20px;
+}
+
+.section-header {
+    max-width: 750px;
+
+    margin: 0 auto 45px;
+
+    text-align: center;
+}
+
+.section-label {
+    display: inline-block;
+
+    margin-bottom: 10px;
+
+    color: var(--primary-blue);
+
+    font-size: 0.78rem;
+    font-weight: 800;
+
+    text-transform: uppercase;
+    letter-spacing: 0.08em;
+}
+
+.section-header h2 {
+    margin-bottom: 14px;
+
+    color: var(--text-dark);
+
+    font-size: clamp(1.8rem, 4vw, 2.7rem);
+
+    line-height: 1.2;
+
+    font-weight: 800;
+}
+
+.section-header p {
+    color: var(--text-light);
+
+    font-size: 0.98rem;
+
+    line-height: 1.8;
+}
+
+
+/* =========================================================
+   CARD GRID
+========================================================= */
+
+.card-grid {
+    display: grid;
+
+    grid-template-columns:
+        repeat(3, minmax(0, 1fr));
+
+    gap: 20px;
+}
+
+.card {
+    padding: 25px;
+
+    border: 1px solid var(--border-soft);
+    border-radius: 18px;
+
+    background: var(--card-white);
+
+    box-shadow:
+        0 8px 25px rgba(22, 50, 79, 0.05);
+
+    transition:
+        transform 0.25s ease,
+        box-shadow 0.25s ease,
+        border-color 0.25s ease;
+}
+
+.card:hover {
+    transform: translateY(-4px);
+
+    border-color: #C5E1EA;
+
+    box-shadow:
+        0 15px 35px rgba(22, 50, 79, 0.09);
+}
+
+.card-icon {
+    width: 48px;
+    height: 48px;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    margin-bottom: 18px;
+
+    border-radius: 14px;
+
+    background: #EAF7FA;
+
+    color: var(--primary-blue);
+
+    font-size: 1.2rem;
+}
+
+.card h3 {
+    margin-bottom: 10px;
+
+    color: var(--text-dark);
+
+    font-size: 1.05rem;
+    font-weight: 800;
+}
+
+.card p {
+    color: var(--text-light);
+
+    font-size: 0.88rem;
+
+    line-height: 1.7;
+}
+
+
+/* =========================================================
+   HOME FEATURE CARDS
+========================================================= */
+
+.home-cards {
+    width: 100%;
+    max-width: 1200px;
+
+    margin: 0 auto;
+
+    padding: 20px;
+}
+
+.home-card-grid {
+    display: grid;
+
+    grid-template-columns:
+        repeat(2, minmax(0, 1fr));
+
+    gap: 24px;
+}
+
+.home-card {
+    position: relative;
+
+    min-height: 250px;
+
+    padding: 30px;
+
+    overflow: hidden;
+
+    border: 1px solid var(--border-soft);
+    border-radius: 22px;
+
+    background: #ffffff;
+
+    box-shadow:
+        0 10px 30px rgba(22, 50, 79, 0.06);
+
+    transition:
+        transform 0.25s ease,
+        box-shadow 0.25s ease;
+}
+
+.home-card:hover {
+    transform: translateY(-5px);
+
+    box-shadow:
+        0 18px 40px rgba(22, 50, 79, 0.10);
+}
+
+.home-card::after {
+    content: "";
+
+    position: absolute;
+
+    width: 180px;
+    height: 180px;
+
+    right: -80px;
+    bottom: -90px;
+
+    border-radius: 50%;
+
+    background: #EAF7FA;
+
+    opacity: 0.8;
+}
+
+.home-card-content {
+    position: relative;
+    z-index: 1;
+
+    max-width: 430px;
+}
+
+.home-card h3 {
+    margin-bottom: 10px;
+
+    color: var(--text-dark);
+
+    font-size: 1.25rem;
+    font-weight: 800;
+}
+
+.home-card p {
+    margin-bottom: 20px;
+
+    color: var(--text-light);
+
+    font-size: 0.9rem;
+
+    line-height: 1.75;
+}
+
+.home-card-link {
+    display: inline-flex;
+    align-items: center;
+    gap: 7px;
+
+    color: var(--primary-blue);
+
+    font-size: 0.86rem;
+    font-weight: 800;
+}
+
+
+/* =========================================================
+   ACCESSIBILITY
+========================================================= */
+
+button:focus-visible,
+a:focus-visible,
+input:focus-visible,
+select:focus-visible,
+textarea:focus-visible {
+    outline: 3px solid rgba(22, 166, 161, 0.28);
+    outline-offset: 2px;
+}
+
+
+/* =========================================================
+   RESPONSIVE - TABLET
+========================================================= */
+
+@media (max-width: 900px) {
+
+    .nav-container {
+        min-height: 64px;
+    }
+
+    .nav-links {
+        gap: 4px;
+    }
+
+    .nav-links a {
+        padding: 7px 10px;
+
+        font-size: 0.84rem;
+    }
+
+    #home {
+        min-height: auto;
+
+        padding: 60px 20px 50px;
+    }
+
+    .hero {
+        grid-template-columns: 1fr;
+
+        gap: 40px;
+    }
+
+    .hero-content {
+        max-width: 800px;
+    }
+
+    .hero-visual {
+        min-height: auto;
+    }
+
+    .hero-card {
+        max-width: 600px;
+    }
+
+    .card-grid {
+        grid-template-columns:
+            repeat(2, minmax(0, 1fr));
+    }
+}
+
+
+/* =========================================================
+   RESPONSIVE - MOBILE
+========================================================= */
+
+@media (max-width: 600px) {
+
+    .nav-container {
+        min-height: 60px;
+
+        padding: 0 14px;
+    }
+
+    .logo-subtitle {
+        display: none;
+    }
+
+    .logo {
+        font-size: 1rem;
+    }
+
+    .logo-icon {
+        width: 34px;
+        height: 34px;
+    }
+
+    .nav-links {
+        overflow-x: auto;
+
+        max-width: 55vw;
+
+        scrollbar-width: none;
+    }
+
+    .nav-links::-webkit-scrollbar {
+        display: none;
+    }
+
+    .nav-links a {
+        min-height: 38px;
+
+        padding: 6px 9px;
+
+        font-size: 0.76rem;
+
+        white-space: nowrap;
+    }
+
+    #home {
+        padding: 45px 16px 40px;
+    }
+
+    .hero {
+        gap: 30px;
+    }
+
+    .hero h1 {
+        font-size: 2.35rem;
+    }
+
+    .hero-description {
+        font-size: 0.92rem;
+    }
+
+    .hero-actions {
+        align-items: stretch;
+
+        flex-direction: column;
+    }
+
+    .primary-button,
+    .secondary-button {
+        width: 100%;
+    }
+
+    .hero-stats {
+        gap: 18px;
+    }
+
+    .hero-card {
+        padding: 20px;
+
+        border-radius: 18px;
+    }
+
+    .health-overview {
+        grid-template-columns: 1fr;
+    }
+
+    .section {
+        padding: 55px 16px;
+    }
+
+    .section-header {
+        margin-bottom: 30px;
+    }
+
+    .section-header h2 {
+        font-size: 1.85rem;
+    }
+
+    .card-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .home-cards {
+        padding: 16px;
+    }
+
+    .home-card-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .home-card {
+        min-height: auto;
+
+        padding: 24px;
+    }
+}
+
+/* =========================================================
+   LEG HEALTH SECTION
+========================================================= */
+
+#leg-health {
+    width: 100%;
+    min-height: 100vh;
+
+    padding: 70px 20px;
+
+    background:
+        linear-gradient(
+            180deg,
+            #F4FAFC 0%,
+            #FFFFFF 100%
+        );
+}
+
+
+/* =========================================================
+   LEG HEALTH HEADER
+========================================================= */
+
+.leg-health-header {
+    max-width: 800px;
+
+    margin: 0 auto 40px;
+
+    text-align: center;
+}
+
+.leg-health-header h2 {
+    margin-bottom: 14px;
+
+    color: var(--text-dark);
+
+    font-size: clamp(1.9rem, 4vw, 2.8rem);
+
+    font-weight: 800;
+
+    line-height: 1.2;
+}
+
+.leg-health-header p {
+    color: var(--text-light);
+
+    font-size: 0.96rem;
+
+    line-height: 1.8;
+}
+
+
+/* =========================================================
+   LEG HEALTH CONTENT
+========================================================= */
+
+.leg-health-content {
+    width: 100%;
+    max-width: 1200px;
+
+    margin: 0 auto;
+
+    display: grid;
+
+    grid-template-columns:
+        minmax(0, 1fr)
+        minmax(0, 1fr);
+
+    gap: 28px;
+
+    align-items: start;
+}
+
+
+/* =========================================================
+   3D LEG CARD
+========================================================= */
+
+.leg-model-card {
+    position: relative;
+
+    min-height: 650px;
+
+    overflow: hidden;
+
+    border: 1px solid var(--border-soft);
+
+    border-radius: 24px;
+
+    background: #FFFFFF;
+
+    box-shadow:
+        0 12px 35px rgba(22, 50, 79, 0.07);
+}
+
+.leg-model-card-header {
+    position: relative;
+    z-index: 5;
+
+    padding: 22px 24px 12px;
+
+    background:
+        linear-gradient(
+            180deg,
+            rgba(255, 255, 255, 0.98),
+            rgba(255, 255, 255, 0.88)
+        );
+}
+
+.leg-model-card-header h3 {
+    margin-bottom: 5px;
+
+    color: var(--text-dark);
+
+    font-size: 1.05rem;
+
+    font-weight: 800;
+}
+
+.leg-model-card-header p {
+    color: var(--text-light);
+
+    font-size: 0.78rem;
+
+    line-height: 1.5;
+}
+
+
+/* =========================================================
+   3D MODEL AREA
+========================================================= */
+
+#leg3d-container {
+    position: relative;
+
+    width: 100%;
+
+    min-height: 500px;
+
+    height: 560px;
+
+    overflow: hidden;
+
+    background:
+        radial-gradient(
+            circle at center,
+            #FFFFFF 0%,
+            #F4FAFC 70%,
+            #ECF7FA 100%
+        );
+}
+
+#leg3d-container canvas {
+    display: block;
+
+    width: 100% !important;
+    height: 100% !important;
+}
+
+
+/* =========================================================
+   LEG MODEL LOADING
+========================================================= */
+
+.model-loading {
+    position: absolute;
+
+    inset: 0;
+
+    z-index: 10;
+
+    display: flex;
+
+    align-items: center;
+    justify-content: center;
+
+    padding: 20px;
+
+    background:
+        rgba(244, 250, 252, 0.92);
+
+    color: var(--text-light);
+
+    text-align: center;
+
+    font-size: 0.85rem;
+}
+
+.model-loading.hidden {
+    display: none;
+}
+
+
+/* =========================================================
+   MODEL CONTROLS
+========================================================= */
+
+.model-controls {
+    position: absolute;
+
+    right: 18px;
+    bottom: 18px;
+
+    z-index: 20;
+
+    display: flex;
+
+    flex-direction: column;
+
+    gap: 8px;
+}
+
+.model-control-button {
+    width: 42px;
+    height: 42px;
+
+    display: flex;
+
+    align-items: center;
+    justify-content: center;
+
+    border: 1px solid var(--border-soft);
+
+    border-radius: 12px;
+
+    background:
+        rgba(255, 255, 255, 0.94);
+
+    color: var(--primary-blue);
+
+    font-size: 1rem;
+
+    box-shadow:
+        0 6px 18px rgba(22, 50, 79, 0.10);
+
+    transition:
+        background-color 0.2s ease,
+        transform 0.2s ease,
+        box-shadow 0.2s ease;
+}
+
+.model-control-button:hover {
+    transform: translateY(-2px);
+
+    background: #EAF7FA;
+
+    box-shadow:
+        0 9px 22px rgba(22, 50, 79, 0.14);
+}
+
+.model-control-button:active {
+    transform: translateY(0);
+}
+
+
+/* =========================================================
+   MODEL INSTRUCTION
+========================================================= */
+
+.model-instruction {
+    position: absolute;
+
+    left: 18px;
+    bottom: 18px;
+
+    z-index: 20;
+
+    max-width: 250px;
+
+    padding: 10px 13px;
+
+    border: 1px solid rgba(220, 236, 243, 0.95);
+
+    border-radius: 10px;
+
+    background:
+        rgba(255, 255, 255, 0.92);
+
+    color: var(--text-light);
+
+    font-size: 0.7rem;
+
+    line-height: 1.5;
+
+    box-shadow:
+        0 5px 15px rgba(22, 50, 79, 0.07);
+}
+
+
+/* =========================================================
+   LEG INFORMATION PANEL
+========================================================= */
+
+.leg-info-panel {
+    min-height: 650px;
+
+    padding: 28px;
+
+    border: 1px solid var(--border-soft);
+
+    border-radius: 24px;
+
+    background: #FFFFFF;
+
+    box-shadow:
+        0 12px 35px rgba(22, 50, 79, 0.07);
+}
+
+.leg-info-panel h3 {
+    margin-bottom: 10px;
+
+    color: var(--text-dark);
+
+    font-size: 1.25rem;
+
+    font-weight: 800;
+}
+
+.leg-info-panel > p {
+    margin-bottom: 24px;
+
+    color: var(--text-light);
+
+    font-size: 0.9rem;
+
+    line-height: 1.75;
+}
+
+
+/* =========================================================
+   LEG PART INFORMATION
+========================================================= */
+
+.leg-part-info {
+    display: none;
+}
+
+.leg-part-info.active {
+    display: block;
+
+    animation:
+        legInfoFade 0.25s ease;
+}
+
+@keyframes legInfoFade {
+    from {
+        opacity: 0;
+
+        transform: translateY(6px);
+    }
+
+    to {
+        opacity: 1;
+
+        transform: translateY(0);
+    }
+}
+
+.leg-part-title {
+    display: flex;
+
+    align-items: center;
+
+    gap: 10px;
+
+    margin-bottom: 14px;
+}
+
+.leg-part-title h4 {
+    color: var(--primary-blue);
+
+    font-size: 1.1rem;
+
+    font-weight: 800;
+}
+
+.leg-part-title span {
+    display: inline-flex;
+
+    align-items: center;
+    justify-content: center;
+
+    min-width: 28px;
+    height: 28px;
+
+    padding: 0 8px;
+
+    border-radius: 999px;
+
+    background: #EAF7FA;
+
+    color: var(--primary-blue);
+
+    font-size: 0.7rem;
+
+    font-weight: 800;
+}
+
+.leg-part-info p {
+    margin-bottom: 14px;
+
+    color: var(--text-light);
+
+    font-size: 0.86rem;
+
+    line-height: 1.75;
+}
+
+
+/* =========================================================
+   LEG INFORMATION LIST
+========================================================= */
+
+.leg-info-list {
+    display: flex;
+
+    flex-direction: column;
+
+    gap: 10px;
+
+    margin: 18px 0 0;
+
+    padding: 0;
+
+    list-style: none;
+}
+
+.leg-info-list li {
+    position: relative;
+
+    padding: 11px 14px 11px 34px;
+
+    border: 1px solid #E4F0F4;
+
+    border-radius: 10px;
+
+    background: #F9FCFD;
+
+    color: var(--text-light);
+
+    font-size: 0.82rem;
+
+    line-height: 1.55;
+}
+
+.leg-info-list li::before {
+    content: "✓";
+
+    position: absolute;
+
+    left: 12px;
+    top: 11px;
+
+    color: var(--health-green);
+
+    font-size: 0.8rem;
+
+    font-weight: 800;
+}
+
+
+/* =========================================================
+   LEG HEALTH NOTICE
+========================================================= */
+
+.leg-health-notice {
+    display: flex;
+
+    align-items: flex-start;
+
+    gap: 12px;
+
+    margin-top: 25px;
+
+    padding: 14px 16px;
+
+    border: 1px solid #DCECF3;
+
+    border-radius: 14px;
+
+    background: #F4FAFC;
+}
+
+.leg-health-notice-icon {
+    flex: 0 0 auto;
+
+    width: 32px;
+    height: 32px;
+
+    display: flex;
+
+    align-items: center;
+    justify-content: center;
+
+    border-radius: 9px;
+
+    background: #EAF7FA;
+
+    color: var(--primary-blue);
+
+    font-size: 0.85rem;
+
+    font-weight: 800;
+}
+
+.leg-health-notice p {
+    margin: 0;
+
+    color: var(--text-light);
+
+    font-size: 0.75rem;
+
+    line-height: 1.6;
+}
+
+
+/* =========================================================
+   LEG PART BUTTONS
+========================================================= */
+
+.leg-part-buttons {
+    display: grid;
+
+    grid-template-columns:
+        repeat(5, minmax(0, 1fr));
+
+    gap: 8px;
+
+    margin-top: 24px;
+}
+
+.leg-part-button {
+    min-height: 42px;
+
+    padding: 8px 7px;
+
+    border: 1px solid var(--border-soft);
+
+    border-radius: 10px;
+
+    background: #FFFFFF;
+
+    color: var(--text-light);
+
+    font-size: 0.72rem;
+
+    font-weight: 700;
+
+    transition:
+        background-color 0.2s ease,
+        color 0.2s ease,
+        border-color 0.2s ease,
+        transform 0.2s ease;
+}
+
+.leg-part-button:hover {
+    transform: translateY(-1px);
+
+    border-color: #BFDDE8;
+
+    background: #F2FAFC;
+
+    color: var(--primary-blue);
+}
+
+.leg-part-button.active {
+    border-color: var(--primary-blue);
+
+    background: var(--primary-blue);
+
+    color: #FFFFFF;
+
+    box-shadow:
+        0 6px 15px rgba(11, 111, 164, 0.16);
+}
+
+
+/* =========================================================
+   LEG HEALTH RESPONSIVE
+========================================================= */
+
+@media (max-width: 900px) {
+
+    #leg-health {
+        padding: 55px 20px;
+    }
+
+    .leg-health-content {
+        grid-template-columns: 1fr;
+
+        gap: 20px;
+    }
+
+    .leg-model-card,
+    .leg-info-panel {
+        min-height: auto;
+    }
+
+    #leg3d-container {
+        height: 520px;
+    }
+}
+
+
+@media (max-width: 600px) {
+
+    #leg-health {
+        padding: 45px 16px;
+    }
+
+    .leg-health-header {
+        margin-bottom: 28px;
+    }
+
+    .leg-health-header h2 {
+        font-size: 1.9rem;
+    }
+
+    .leg-health-header p {
+        font-size: 0.86rem;
+    }
+
+    .leg-model-card {
+        border-radius: 18px;
+    }
+
+    .leg-model-card-header {
+        padding: 18px 18px 10px;
+    }
+
+    #leg3d-container {
+        min-height: 400px;
+
+        height: 450px;
+    }
+
+    .leg-info-panel {
+        padding: 20px;
+
+        border-radius: 18px;
+    }
+
+    .leg-part-buttons {
+        grid-template-columns:
+            repeat(2, minmax(0, 1fr));
+
+        gap: 8px;
+    }
+
+    .leg-part-button {
+        min-height: 40px;
+
+        font-size: 0.7rem;
+    }
+
+    .model-control-button {
+        width: 38px;
+        height: 38px;
+    }
+
+    .model-instruction {
+        right: 65px;
+
+        left: 12px;
+
+        bottom: 12px;
+
+        max-width: none;
+
+        font-size: 0.66rem;
+    }
+}
+
+/* =========================================================
+   HAPTIC MOTOR SECTION
+========================================================= */
+
+#haptic-motor {
+    width: 100%;
+    min-height: 100vh;
+
+    padding: 70px 20px;
+
+    background:
+        linear-gradient(
+            180deg,
+            #FFFFFF 0%,
+            #F4FAFC 100%
+        );
+}
+
+
+/* =========================================================
+   HAPTIC MOTOR HEADER
+========================================================= */
+
+.haptic-header {
+    max-width: 800px;
+
+    margin: 0 auto 40px;
+
+    text-align: center;
+}
+
+.haptic-header h2 {
+    margin-bottom: 14px;
+
+    color: var(--text-dark);
+
+    font-size: clamp(1.9rem, 4vw, 2.8rem);
+
+    font-weight: 800;
+
+    line-height: 1.2;
+}
+
+.haptic-header p {
+    color: var(--text-light);
+
+    font-size: 0.96rem;
+
+    line-height: 1.8;
+}
+
+
+/* =========================================================
+   HAPTIC MOTOR CONTENT
+========================================================= */
+
+.haptic-content {
+    width: 100%;
+    max-width: 1100px;
+
+    margin: 0 auto;
+
+    display: grid;
+
+    grid-template-columns:
+        minmax(0, 1fr)
+        minmax(0, 1fr);
+
+    gap: 25px;
+
+    align-items: start;
+}
+
+
+/* =========================================================
+   HAPTIC MOTOR CARD
+========================================================= */
+
+.haptic-card {
+    padding: 28px;
+
+    border: 1px solid var(--border-soft);
+
+    border-radius: 22px;
+
+    background: #FFFFFF;
+
+    box-shadow:
+        0 12px 35px rgba(22, 50, 79, 0.07);
+}
+
+.haptic-card h3 {
+    margin-bottom: 9px;
+
+    color: var(--text-dark);
+
+    font-size: 1.15rem;
+
+    font-weight: 800;
+}
+
+.haptic-card-description {
+    margin-bottom: 25px;
+
+    color: var(--text-light);
+
+    font-size: 0.84rem;
+
+    line-height: 1.7;
+}
+
+
+/* =========================================================
+   CONNECTION STATUS
+========================================================= */
+
+.connection-status {
+    display: flex;
+
+    align-items: center;
+
+    gap: 10px;
+
+    margin-bottom: 20px;
+
+    padding: 13px 15px;
+
+    border: 1px solid var(--border-soft);
+
+    border-radius: 12px;
+
+    background: #F8FCFD;
+
+    color: var(--text-light);
+
+    font-size: 0.78rem;
+
+    font-weight: 600;
+}
+
+.connection-status::before {
+    content: "";
+
+    width: 9px;
+    height: 9px;
+
+    flex: 0 0 auto;
+
+    border-radius: 50%;
+
+    background: #A8B7C0;
+}
+
+.connection-status.connected {
+    border-color: #CFE9D9;
+
+    background: #F3FBF6;
+
+    color: #3E8056;
+}
+
+.connection-status.connected::before {
+    background: var(--health-green);
+}
+
+.connection-status.connecting {
+    border-color: #D7EAF2;
+
+    background: #F3FAFC;
+
+    color: var(--primary-blue);
+}
+
+.connection-status.connecting::before {
+    background: var(--primary-blue);
+
+    animation:
+        statusPulse 1.2s ease-in-out infinite;
+}
+
+.connection-status.error {
+    border-color: #F0D8D8;
+
+    background: #FFF8F8;
+
+    color: #A34A4A;
+}
+
+.connection-status.error::before {
+    background: #C96565;
+}
+
+@keyframes statusPulse {
+    0%,
+    100% {
+        opacity: 0.45;
+
+        transform: scale(0.9);
+    }
+
+    50% {
+        opacity: 1;
+
+        transform: scale(1.15);
+    }
+}
+
+
+/* =========================================================
+   CONNECTION BUTTONS
+========================================================= */
+
+.connection-buttons {
+    display: grid;
+
+    grid-template-columns:
+        repeat(2, minmax(0, 1fr));
+
+    gap: 10px;
+
+    margin-bottom: 25px;
+}
+
+.connect-button {
+    min-height: 45px;
+
+    padding: 10px 14px;
+
+    border: 1px solid var(--primary-blue);
+
+    border-radius: 10px;
+
+    background: #FFFFFF;
+
+    color: var(--primary-blue);
+
+    font-size: 0.82rem;
+
+    font-weight: 700;
+
+    transition:
+        background-color 0.2s ease,
+        color 0.2s ease,
+        transform 0.2s ease,
+        box-shadow 0.2s ease;
+}
+
+.connect-button:hover {
+    transform: translateY(-1px);
+
+    background: #EAF7FA;
+
+    box-shadow:
+        0 6px 16px rgba(11, 111, 164, 0.10);
+}
+
+.connect-button.active {
+    background: var(--primary-blue);
+
+    color: #FFFFFF;
+
+    box-shadow:
+        0 7px 18px rgba(11, 111, 164, 0.16);
+}
+
+
+/* =========================================================
+   HAPTIC CONTROL GROUP
+========================================================= */
+
+.haptic-control-group {
+    margin-bottom: 22px;
+}
+
+.haptic-control-group:last-child {
+    margin-bottom: 0;
+}
+
+.haptic-control-group label {
+    display: block;
+
+    margin-bottom: 9px;
+
+    color: var(--text-dark);
+
+    font-size: 0.8rem;
+
+    font-weight: 800;
+}
+
+
+/* =========================================================
+   HAPTIC SELECT
+========================================================= */
+
+.haptic-select {
+    width: 100%;
+
+    min-height: 44px;
+
+    padding: 9px 12px;
+
+    border: 1px solid var(--border-soft);
+
+    border-radius: 10px;
+
+    outline: none;
+
+    background: #FFFFFF;
+
+    color: var(--text-dark);
+
+    font-size: 0.82rem;
+
+    cursor: pointer;
+
+    transition:
+        border-color 0.2s ease,
+        box-shadow 0.2s ease;
+}
+
+.haptic-select:hover {
+    border-color: #BFDDE8;
+}
+
+.haptic-select:focus {
+    border-color: var(--primary-blue);
+
+    box-shadow:
+        0 0 0 3px rgba(11, 111, 164, 0.10);
+}
+
+
+/* =========================================================
+   INTENSITY OPTIONS
+========================================================= */
+
+.intensity-options {
+    display: grid;
+
+    grid-template-columns:
+        repeat(3, minmax(0, 1fr));
+
+    gap: 8px;
+}
+
+.intensity-option {
+    min-height: 44px;
+
+    padding: 8px;
+
+    border: 1px solid var(--border-soft);
+
+    border-radius: 10px;
+
+    background: #FFFFFF;
+
+    color: var(--text-light);
+
+    font-size: 0.75rem;
+
+    font-weight: 700;
+
+    transition:
+        background-color 0.2s ease,
+        border-color 0.2s ease,
+        color 0.2s ease,
+        transform 0.2s ease;
+}
+
+.intensity-option:hover {
+    transform: translateY(-1px);
+
+    border-color: #BFDDE8;
+
+    background: #F4FAFC;
+}
+
+.intensity-option.active {
+    border-color: var(--secondary-teal);
+
+    background: #EAF8F8;
+
+    color: #147D7A;
+}
+
+
+/* =========================================================
+   DURATION OPTIONS
+========================================================= */
+
+.duration-options {
+    display: grid;
+
+    grid-template-columns:
+        repeat(3, minmax(0, 1fr));
+
+    gap: 8px;
+}
+
+.duration-option {
+    min-height: 44px;
+
+    padding: 8px;
+
+    border: 1px solid var(--border-soft);
+
+    border-radius: 10px;
+
+    background: #FFFFFF;
+
+    color: var(--text-light);
+
+    font-size: 0.75rem;
+
+    font-weight: 700;
+
+    transition:
+        background-color 0.2s ease,
+        border-color 0.2s ease,
+        color 0.2s ease;
+}
+
+.duration-option:hover {
+    border-color: #BFDDE8;
+
+    background: #F4FAFC;
+}
+
+.duration-option.active {
+    border-color: var(--primary-blue);
+
+    background: #EAF7FA;
+
+    color: var(--primary-blue);
+}
+
+
+/* =========================================================
+   CUSTOM DURATION
+========================================================= */
+
+.custom-duration {
+    display: none;
+
+    margin-top: 10px;
+}
+
+.custom-duration.active {
+    display: block;
+}
+
+.custom-duration input {
+    width: 100%;
+
+    min-height: 43px;
+
+    padding: 9px 12px;
+
+    border: 1px solid var(--border-soft);
+
+    border-radius: 10px;
+
+    outline: none;
+
+    background: #FFFFFF;
+
+    color: var(--text-dark);
+
+    font-size: 0.82rem;
+}
+
+.custom-duration input:focus {
+    border-color: var(--primary-blue);
+
+    box-shadow:
+        0 0 0 3px rgba(11, 111, 164, 0.10);
+}
+
+
+/* =========================================================
+   PATTERN OPTIONS
+========================================================= */
+
+.pattern-options {
+    display: grid;
+
+    grid-template-columns:
+        repeat(3, minmax(0, 1fr));
+
+    gap: 8px;
+}
+
+.pattern-option {
+    min-height: 44px;
+
+    padding: 8px 6px;
+
+    border: 1px solid var(--border-soft);
+
+    border-radius: 10px;
+
+    background: #FFFFFF;
+
+    color: var(--text-light);
+
+    font-size: 0.72rem;
+
+    font-weight: 700;
+
+    transition:
+        background-color 0.2s ease,
+        border-color 0.2s ease,
+        color 0.2s ease;
+}
+
+.pattern-option:hover {
+    border-color: #BFDDE8;
+
+    background: #F4FAFC;
+}
+
+.pattern-option.active {
+    border-color: var(--secondary-teal);
+
+    background: #EAF8F8;
+
+    color: #147D7A;
+}
+
+
+/* =========================================================
+   VIBRATION ACTIONS
+========================================================= */
+
+.vibration-actions {
+    display: grid;
+
+    grid-template-columns:
+        repeat(2, minmax(0, 1fr));
+
+    gap: 10px;
+
+    margin-top: 28px;
+}
+
+.start-vibration-button,
+.stop-vibration-button {
+    min-height: 48px;
+
+    border-radius: 11px;
+
+    font-size: 0.84rem;
+
+    font-weight: 800;
+
+    transition:
+        transform 0.2s ease,
+        box-shadow 0.2s ease,
+        background-color 0.2s ease;
+}
+
+.start-vibration-button {
+    border: 1px solid var(--health-green);
+
+    background: var(--health-green);
+
+    color: #FFFFFF;
+
+    box-shadow:
+        0 7px 18px rgba(85, 184, 121, 0.18);
+}
+
+.start-vibration-button:hover {
+    transform: translateY(-1px);
+
+    box-shadow:
+        0 10px 22px rgba(85, 184, 121, 0.25);
+}
+
+.stop-vibration-button {
+    border: 1px solid #D8E4E9;
+
+    background: #F7FAFB;
+
+    color: #A24C4C;
+}
+
+.stop-vibration-button:hover {
+    transform: translateY(-1px);
+
+    background: #FFF7F7;
+
+    border-color: #E8CCCC;
+}
+
+
+/* =========================================================
+   DISABLED HAPTIC CONTROLS
+========================================================= */
+
+.haptic-select:disabled,
+.connect-button:disabled,
+.intensity-option:disabled,
+.duration-option:disabled,
+.pattern-option:disabled,
+.start-vibration-button:disabled,
+.stop-vibration-button:disabled {
+    cursor: not-allowed;
+
+    opacity: 0.55;
+}
+
+
+/* =========================================================
+   MOTOR INFORMATION CARD
+========================================================= */
+
+.motor-info-card {
+    padding: 28px;
+
+    border: 1px solid var(--border-soft);
+
+    border-radius: 22px;
+
+    background:
+        linear-gradient(
+            145deg,
+            #FFFFFF 0%,
+            #F2FAFC 100%
+        );
+
+    box-shadow:
+        0 12px 35px rgba(22, 50, 79, 0.07);
+}
+
+.motor-info-card h3 {
+    margin-bottom: 10px;
+
+    color: var(--text-dark);
+
+    font-size: 1.15rem;
+
+    font-weight: 800;
+}
+
+.motor-info-card > p {
+    margin-bottom: 24px;
+
+    color: var(--text-light);
+
+    font-size: 0.84rem;
+
+    line-height: 1.75;
+}
+
+
+/* =========================================================
+   MOTOR FEATURES
+========================================================= */
+
+.motor-features {
+    display: grid;
+
+    grid-template-columns:
+        repeat(2, minmax(0, 1fr));
+
+    gap: 12px;
+}
+
+.motor-feature {
+    padding: 16px;
+
+    border: 1px solid #E2EEF3;
+
+    border-radius: 14px;
+
+    background: rgba(255, 255, 255, 0.82);
+}
+
+.motor-feature-icon {
+    width: 36px;
+    height: 36px;
+
+    display: flex;
+
+    align-items: center;
+    justify-content: center;
+
+    margin-bottom: 10px;
+
+    border-radius: 10px;
+
+    background: #EAF7FA;
+
+    color: var(--primary-blue);
+
+    font-size: 0.8rem;
+
+    font-weight: 800;
+}
+
+.motor-feature h4 {
+    margin-bottom: 5px;
+
+    color: var(--text-dark);
+
+    font-size: 0.8rem;
+
+    font-weight: 800;
+}
+
+.motor-feature p {
+    color: var(--text-light);
+
+    font-size: 0.72rem;
+
+    line-height: 1.6;
+}
+
+
+/* =========================================================
+   SAFETY NOTICE
+========================================================= */
+
+.haptic-safety-notice {
+    display: flex;
+
+    align-items: flex-start;
+
+    gap: 12px;
+
+    margin-top: 22px;
+
+    padding: 15px 16px;
+
+    border: 1px solid #E7E2D2;
+
+    border-radius: 14px;
+
+    background: #FFFCF4;
+}
+
+.haptic-safety-icon {
+    width: 32px;
+    height: 32px;
+
+    flex: 0 0 auto;
+
+    display: flex;
+
+    align-items: center;
+    justify-content: center;
+
+    border-radius: 9px;
+
+    background: #FFF3CF;
+
+    color: #9A7624;
+
+    font-size: 0.8rem;
+
+    font-weight: 800;
+}
+
+.haptic-safety-notice p {
+    margin: 0;
+
+    color: #75663F;
+
+    font-size: 0.72rem;
+
+    line-height: 1.65;
+}
+
+
+/* =========================================================
+   HAPTIC MOTOR RESPONSIVE
+========================================================= */
+
+@media (max-width: 900px) {
+
+    #haptic-motor {
+        padding: 55px 20px;
+    }
+
+    .haptic-content {
+        grid-template-columns: 1fr;
+
+        max-width: 750px;
+    }
+}
+
+
+@media (max-width: 600px) {
+
+    #haptic-motor {
+        padding: 45px 16px;
+    }
+
+    .haptic-header {
+        margin-bottom: 28px;
+    }
+
+    .haptic-header h2 {
+        font-size: 1.9rem;
+    }
+
+    .haptic-header p {
+        font-size: 0.86rem;
+    }
+
+    .haptic-card,
+    .motor-info-card {
+        padding: 20px;
+
+        border-radius: 18px;
+    }
+
+    .connection-buttons {
+        grid-template-columns: 1fr;
+    }
+
+    .intensity-options,
+    .duration-options,
+    .pattern-options {
+        grid-template-columns: 1fr;
+    }
+
+    .vibration-actions {
+        grid-template-columns: 1fr;
+    }
+
+    .motor-features {
+        grid-template-columns: 1fr;
+    }
+}
+
+/* =========================================================
+   ABOUT SECTION
+========================================================= */
+
+#about {
+    width: 100%;
+
+    padding: 75px 20px 65px;
+
+    background:
+        linear-gradient(
+            180deg,
+            #F4FAFC 0%,
+            #FFFFFF 100%
+        );
+}
+
+
+/* =========================================================
+   ABOUT HEADER
+========================================================= */
+
+.about-header {
+    max-width: 750px;
+
+    margin: 10px auto 35px;
+
+    text-align: center;
+}
+
+.about-header h2 {
+    margin-bottom: 14px;
+
+    color: var(--text-dark);
+
+    font-size: clamp(1.9rem, 4vw, 2.8rem);
+
+    line-height: 1.2;
+
+    font-weight: 800;
+}
+
+.about-header p {
+    color: var(--text-light);
+
+    font-size: 0.94rem;
+
+    line-height: 1.8;
+}
+
+
+/* =========================================================
+   ABOUT CONTENT
+========================================================= */
+
+.about-content {
+    width: 100%;
+    max-width: 1100px;
+
+    margin: 0 auto;
+
+    display: grid;
+
+    grid-template-columns:
+        1.1fr
+        0.9fr;
+
+    gap: 24px;
+
+    align-items: stretch;
+}
+
+
+/* =========================================================
+   ABOUT CARD
+========================================================= */
+
+.about-card {
+    padding: 30px;
+
+    border: 1px solid var(--border-soft);
+
+    border-radius: 22px;
+
+    background: #FFFFFF;
+
+    box-shadow:
+        0 12px 35px rgba(22, 50, 79, 0.06);
+}
+
+.about-card h3 {
+    margin-bottom: 12px;
+
+    color: var(--text-dark);
+
+    font-size: 1.15rem;
+
+    font-weight: 800;
+}
+
+.about-card p {
+    margin-bottom: 14px;
+
+    color: var(--text-light);
+
+    font-size: 0.86rem;
+
+    line-height: 1.8;
+}
+
+.about-card p:last-child {
+    margin-bottom: 0;
+}
+
+
+/* =========================================================
+   ABOUT HIGHLIGHTS
+========================================================= */
+
+.about-highlights {
+    display: grid;
+
+    grid-template-columns:
+        repeat(2, minmax(0, 1fr));
+
+    gap: 12px;
+
+    margin-top: 24px;
+}
+
+.about-highlight {
+    padding: 18px;
+
+    border: 1px solid #E2EEF3;
+
+    border-radius: 14px;
+
+    background: #F9FCFD;
+}
+
+.about-highlight strong {
+    display: block;
+
+    margin-bottom: 4px;
+
+    color: var(--primary-blue);
+
+    font-size: 0.86rem;
+
+    font-weight: 800;
+}
+
+.about-highlight span {
+    display: block;
+
+    color: var(--text-light);
+
+    font-size: 0.72rem;
+
+    line-height: 1.5;
+}
+
+
+/* =========================================================
+   PROJECT INFORMATION
+========================================================= */
+
+.project-info {
+    display: flex;
+
+    flex-direction: column;
+
+    gap: 12px;
+}
+
+.project-info-item {
+    display: flex;
+
+    align-items: flex-start;
+
+    gap: 13px;
+
+    padding: 15px;
+
+    border: 1px solid var(--border-soft);
+
+    border-radius: 14px;
+
+    background: #FFFFFF;
+}
+
+.project-info-icon {
+    width: 36px;
+    height: 36px;
+
+    flex: 0 0 auto;
+
+    display: flex;
+
+    align-items: center;
+    justify-content: center;
+
+    border-radius: 10px;
+
+    background: #EAF7FA;
+
+    color: var(--primary-blue);
+
+    font-size: 0.8rem;
+
+    font-weight: 800;
+}
+
+.project-info-text {
+    min-width: 0;
+}
+
+.project-info-text strong {
+    display: block;
+
+    margin-bottom: 3px;
+
+    color: var(--text-dark);
+
+    font-size: 0.8rem;
+
+    font-weight: 800;
+}
+
+.project-info-text span {
+    display: block;
+
+    color: var(--text-light);
+
+    font-size: 0.72rem;
+
+    line-height: 1.55;
+}
+
+
+/* =========================================================
+   HOW IT WORKS SECTION
+========================================================= */
+
+.how-it-works {
+    width: 100%;
+    max-width: 1200px;
+
+    margin: 45px auto 0;
+}
+
+.how-it-works-header {
+    max-width: 700px;
+
+    margin: 0 auto 28px;
+
+    text-align: center;
+}
+
+.how-it-works-header h3 {
+    margin-bottom: 8px;
+
+    color: var(--text-dark);
+
+    font-size: 1.4rem;
+
+    font-weight: 800;
+}
+
+.how-it-works-header p {
+    color: var(--text-light);
+
+    font-size: 0.82rem;
+
+    line-height: 1.7;
+}
+
+
+/* =========================================================
+   HOW IT WORKS STEPS
+========================================================= */
+
+.steps-grid {
+    display: grid;
+
+    grid-template-columns:
+        repeat(4, minmax(0, 1fr));
+
+    gap: 15px;
+}
+
+.step-card {
+    position: relative;
+
+    padding: 22px 18px;
+
+    border: 1px solid var(--border-soft);
+
+    border-radius: 16px;
+
+    background: #FFFFFF;
+
+    box-shadow:
+        0 8px 25px rgba(22, 50, 79, 0.04);
+}
+
+.step-number {
+    width: 32px;
+    height: 32px;
+
+    display: flex;
+
+    align-items: center;
+    justify-content: center;
+
+    margin-bottom: 12px;
+
+    border-radius: 10px;
+
+    background:
+        linear-gradient(
+            135deg,
+            var(--primary-blue),
+            var(--secondary-teal)
+        );
+
+    color: #FFFFFF;
+
+    font-size: 0.72rem;
+
+    font-weight: 800;
+}
+
+.step-card h4 {
+    margin-bottom: 6px;
+
+    color: var(--text-dark);
+
+    font-size: 0.82rem;
+
+    font-weight: 800;
+}
+
+.step-card p {
+    color: var(--text-light);
+
+    font-size: 0.7rem;
+
+    line-height: 1.65;
+}
+
+
+/* =========================================================
+   EDUCATIONAL DISCLAIMER
+========================================================= */
+
+.disclaimer {
+    width: 100%;
+    max-width: 900px;
+
+    margin: 35px auto 0;
+
+    padding: 16px 18px;
+
+    border: 1px solid #DCECF3;
+
+    border-radius: 14px;
+
+    background: #F7FCFD;
+
+    text-align: center;
+}
+
+.disclaimer p {
+    margin: 0;
+
+    color: var(--text-light);
+
+    font-size: 0.72rem;
+
+    line-height: 1.7;
+}
+
+.disclaimer strong {
+    color: var(--text-dark);
+}
+
+
+/* =========================================================
+   FOOTER
+========================================================= */
+
+footer {
+    width: 100%;
+
+    padding: 35px 20px 28px;
+
+    border-top: 1px solid var(--border-soft);
+
+    background: #FFFFFF;
+}
+
+.footer-container {
+    width: 100%;
+    max-width: 1200px;
+
+    margin: 0 auto;
+
+    display: flex;
+
+    align-items: center;
+    justify-content: space-between;
+
+    gap: 25px;
+}
+
+.footer-brand {
+    display: flex;
+
+    flex-direction: column;
+
+    gap: 4px;
+}
+
+.footer-brand strong {
+    color: var(--primary-blue);
+
+    font-size: 0.9rem;
+
+    font-weight: 800;
+}
+
+.footer-brand span {
+    color: var(--text-light);
+
+    font-size: 0.68rem;
+}
+
+.footer-links {
+    display: flex;
+
+    align-items: center;
+
+    flex-wrap: wrap;
+
+    gap: 18px;
+}
+
+.footer-links a {
+    color: var(--text-light);
+
+    font-size: 0.7rem;
+
+    font-weight: 600;
+
+    transition:
+        color 0.2s ease;
+}
+
+.footer-links a:hover {
+    color: var(--primary-blue);
+}
+
+
+/* =========================================================
+   FOOTER BOTTOM
+========================================================= */
+
+.footer-bottom {
+    width: 100%;
+    max-width: 1200px;
+
+    margin: 25px auto 0;
+
+    padding-top: 18px;
+
+    border-top: 1px solid #E8F1F4;
+
+    display: flex;
+
+    align-items: center;
+    justify-content: space-between;
+
+    gap: 15px;
+}
+
+.footer-bottom p {
+    margin: 0;
+
+    color: var(--text-light);
+
+    font-size: 0.66rem;
+
+    line-height: 1.5;
+}
+
+
+/* =========================================================
+   BACK TO HOME BUTTON
+========================================================= */
+
+.back-home {
+    display: inline-flex;
+
+    align-items: center;
+    justify-content: center;
+
+    min-height: 42px;
+
+    padding: 9px 17px;
+
+    border: 1px solid var(--border-soft);
+
+    border-radius: 10px;
+
+    background: #FFFFFF;
+
+    color: var(--primary-blue);
+
+    font-size: 0.75rem;
+
+    font-weight: 800;
+
+    transition:
+        background-color 0.2s ease,
+        border-color 0.2s ease,
+        transform 0.2s ease;
+}
+
+.back-home:hover {
+    transform: translateY(-1px);
+
+    border-color: #BFDDE8;
+
+    background: #EAF7FA;
+}
+
+
+/* =========================================================
+   ABOUT / FOOTER RESPONSIVE
+========================================================= */
+
+@media (max-width: 900px) {
+
+    #about {
+        padding: 55px 20px;
+    }
+
+    .about-content {
+        grid-template-columns: 1fr;
+
+        max-width: 750px;
+    }
+
+    .steps-grid {
+        grid-template-columns:
+            repeat(2, minmax(0, 1fr));
+    }
+
+    .footer-container {
+        align-items: flex-start;
+
+        flex-direction: column;
+    }
+
+    .footer-links {
+        gap: 12px 18px;
+    }
+}
+
+
+@media (max-width: 600px) {
+
+    #about {
+        padding: 45px 16px 40px;
+    }
+
+    .about-header {
+        margin-bottom: 28px;
+    }
+
+    .about-header h2 {
+        font-size: 1.9rem;
+    }
+
+    .about-header p {
+        font-size: 0.86rem;
+    }
+
+    .about-card {
+        padding: 20px;
+
+        border-radius: 18px;
+    }
+
+    .about-highlights {
+        grid-template-columns: 1fr;
+    }
+
+    .steps-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .step-card {
+        padding: 18px;
+    }
+
+    footer {
+        padding: 28px 16px 22px;
+    }
+
+    .footer-container {
+        gap: 18px;
+    }
+
+    .footer-links {
+        width: 100%;
+
+        display: grid;
+
+        grid-template-columns:
+            repeat(2, minmax(0, 1fr));
+
+        gap: 10px;
+    }
+
+    .footer-bottom {
+        align-items: flex-start;
+
+        flex-direction: column;
+    }
+
+    .back-home {
+        width: 100%;
+    }
+}
+
+/* =========================================================
+   SYSTEM OVERVIEW
+========================================================= */
+
+.system-overview {
+    width: 100%;
+    max-width: 1200px;
+
+    margin: 0 auto;
+
+    padding: 65px 20px;
+}
+
+.system-overview-header {
+    max-width: 760px;
+
+    margin: 0 auto 38px;
+
+    text-align: center;
+}
+
+.system-overview-header h2 {
+    margin-bottom: 12px;
+
+    color: var(--text-dark);
+
+    font-size: clamp(1.8rem, 4vw, 2.6rem);
+
+    line-height: 1.2;
+
+    font-weight: 800;
+}
+
+.system-overview-header p {
+    color: var(--text-light);
+
+    font-size: 0.9rem;
+
+    line-height: 1.8;
+}
+
+
+/* =========================================================
+   SYSTEM OVERVIEW GRID
+========================================================= */
+
+.system-overview-grid {
+    display: grid;
+
+    grid-template-columns:
+        repeat(3, minmax(0, 1fr));
+
+    gap: 18px;
+}
+
+.system-overview-card {
+    padding: 25px;
+
+    border: 1px solid var(--border-soft);
+
+    border-radius: 18px;
+
+    background: #FFFFFF;
+
+    box-shadow:
+        0 8px 25px rgba(22, 50, 79, 0.05);
+
+    transition:
+        transform 0.2s ease,
+        box-shadow 0.2s ease;
+}
+
+.system-overview-card:hover {
+    transform: translateY(-3px);
+
+    box-shadow:
+        0 14px 32px rgba(22, 50, 79, 0.09);
+}
+
+.system-overview-icon {
+    width: 44px;
+    height: 44px;
+
+    display: flex;
+
+    align-items: center;
+    justify-content: center;
+
+    margin-bottom: 15px;
+
+    border-radius: 12px;
+
+    background: #EAF7FA;
+
+    color: var(--primary-blue);
+
+    font-size: 0.95rem;
+
+    font-weight: 800;
+}
+
+.system-overview-card h3 {
+    margin-bottom: 8px;
+
+    color: var(--text-dark);
+
+    font-size: 0.95rem;
+
+    font-weight: 800;
+}
+
+.system-overview-card p {
+    color: var(--text-light);
+
+    font-size: 0.76rem;
+
+    line-height: 1.7;
+}
+
+
+/* =========================================================
+   HOW THE SYSTEM WORKS
+========================================================= */
+
+.system-flow {
+    width: 100%;
+    max-width: 1100px;
+
+    margin: 50px auto 0;
+}
+
+.system-flow-header {
+    margin-bottom: 25px;
+
+    text-align: center;
+}
+
+.system-flow-header h3 {
+    margin-bottom: 7px;
+
+    color: var(--text-dark);
+
+    font-size: 1.35rem;
+
+    font-weight: 800;
+}
+
+.system-flow-header p {
+    color: var(--text-light);
+
+    font-size: 0.8rem;
+
+    line-height: 1.7;
+}
+
+.system-flow-steps {
+    display: grid;
+
+    grid-template-columns:
+        repeat(5, minmax(0, 1fr));
+
+    gap: 10px;
+
+    align-items: stretch;
+}
+
+.system-flow-step {
+    position: relative;
+
+    padding: 20px 15px;
+
+    border: 1px solid var(--border-soft);
+
+    border-radius: 15px;
+
+    background: #FFFFFF;
+
+    text-align: center;
+}
+
+.system-flow-step-number {
+    width: 30px;
+    height: 30px;
+
+    display: flex;
+
+    align-items: center;
+    justify-content: center;
+
+    margin: 0 auto 11px;
+
+    border-radius: 50%;
+
+    background: #EAF7FA;
+
+    color: var(--primary-blue);
+
+    font-size: 0.7rem;
+
+    font-weight: 800;
+}
+
+.system-flow-step h4 {
+    margin-bottom: 5px;
+
+    color: var(--text-dark);
+
+    font-size: 0.76rem;
+
+    font-weight: 800;
+}
+
+.system-flow-step p {
+    color: var(--text-light);
+
+    font-size: 0.66rem;
+
+    line-height: 1.6;
+}
+
+
+/* =========================================================
+   3D LEG GUIDE
+========================================================= */
+
+.leg-guide {
+    width: 100%;
+    max-width: 1100px;
+
+    margin: 45px auto 0;
+
+    padding: 25px;
+
+    border: 1px solid var(--border-soft);
+
+    border-radius: 20px;
+
+    background: #FFFFFF;
+
+    box-shadow:
+        0 8px 25px rgba(22, 50, 79, 0.05);
+}
+
+.leg-guide-header {
+    margin-bottom: 22px;
+
+    text-align: center;
+}
+
+.leg-guide-header h3 {
+    margin-bottom: 7px;
+
+    color: var(--text-dark);
+
+    font-size: 1.2rem;
+
+    font-weight: 800;
+}
+
+.leg-guide-header p {
+    color: var(--text-light);
+
+    font-size: 0.78rem;
+
+    line-height: 1.7;
+}
+
+
+/* =========================================================
+   LEG GUIDE ITEMS
+========================================================= */
+
+.leg-guide-grid {
+    display: grid;
+
+    grid-template-columns:
+        repeat(5, minmax(0, 1fr));
+
+    gap: 10px;
+}
+
+.leg-guide-item {
+    min-height: 105px;
+
+    padding: 16px 12px;
+
+    border: 1px solid #E2EEF3;
+
+    border-radius: 13px;
+
+    background: #F9FCFD;
+
+    text-align: center;
+
+    transition:
+        transform 0.2s ease,
+        border-color 0.2s ease,
+        background-color 0.2s ease;
+}
+
+.leg-guide-item:hover {
+    transform: translateY(-2px);
+
+    border-color: #C5E1EA;
+
+    background: #F3FAFC;
+}
+
+.leg-guide-item-icon {
+    width: 34px;
+    height: 34px;
+
+    display: flex;
+
+    align-items: center;
+    justify-content: center;
+
+    margin: 0 auto 9px;
+
+    border-radius: 10px;
+
+    background: #EAF7FA;
+
+    color: var(--primary-blue);
+
+    font-size: 0.72rem;
+
+    font-weight: 800;
+}
+
+.leg-guide-item h4 {
+    margin-bottom: 4px;
+
+    color: var(--text-dark);
+
+    font-size: 0.72rem;
+
+    font-weight: 800;
+}
+
+.leg-guide-item p {
+    color: var(--text-light);
+
+    font-size: 0.62rem;
+
+    line-height: 1.5;
+}
+
+
+/* =========================================================
+   LEG MODEL HELP TEXT
+========================================================= */
+
+.leg-model-help {
+    margin-top: 15px;
+
+    color: var(--text-light);
+
+    text-align: center;
+
+    font-size: 0.68rem;
+
+    line-height: 1.6;
+}
+
+
+/* =========================================================
+   GENERAL STATUS MESSAGE
+========================================================= */
+
+.status-message {
+    display: none;
+
+    margin-top: 12px;
+
+    padding: 10px 13px;
+
+    border-radius: 9px;
+
+    background: #F4FAFC;
+
+    color: var(--text-light);
+
+    font-size: 0.7rem;
+
+    line-height: 1.5;
+}
+
+.status-message.show {
+    display: block;
+}
+
+.status-message.success {
+    border: 1px solid #D5EBDD;
+
+    background: #F3FBF6;
+
+    color: #3E8056;
+}
+
+.status-message.warning {
+    border: 1px solid #E9DFC4;
+
+    background: #FFFCF4;
+
+    color: #806B37;
+}
+
+.status-message.error {
+    border: 1px solid #E8D2D2;
+
+    background: #FFF8F8;
+
+    color: #9A4E4E;
+}
+
+
+/* =========================================================
+   ACCESSIBILITY HELP
+========================================================= */
+
+.accessibility-note {
+    width: 100%;
+    max-width: 900px;
+
+    margin: 28px auto 0;
+
+    padding: 14px 16px;
+
+    border: 1px solid var(--border-soft);
+
+    border-radius: 12px;
+
+    background: #F8FCFD;
+
+    color: var(--text-light);
+
+    text-align: center;
+
+    font-size: 0.68rem;
+
+    line-height: 1.65;
+}
+
+
+/* =========================================================
+   INTERACTION POLISH
+========================================================= */
+
+.card,
+.home-card,
+.about-card,
+.haptic-card,
+.motor-info-card,
+.leg-model-card,
+.leg-info-panel,
+.system-overview-card,
+.leg-guide,
+.step-card {
+    -webkit-tap-highlight-color: transparent;
+}
+
+button {
+    -webkit-tap-highlight-color: transparent;
+}
+
+button:active {
+    transform: translateY(0);
+}
+
+
+/* =========================================================
+   REDUCED MOTION
+========================================================= */
+
+@media (prefers-reduced-motion: reduce) {
+
+    html {
+        scroll-behavior: auto;
+    }
+
+    *,
+    *::before,
+    *::after {
+        animation-duration: 0.01ms !important;
+        animation-iteration-count: 1 !important;
+        transition-duration: 0.01ms !important;
+    }
+}
+
+
+/* =========================================================
+   LARGE SCREEN ADJUSTMENTS
+========================================================= */
+
+@media (min-width: 1200px) {
+
+    .section {
+        padding-left: 0;
+        padding-right: 0;
+    }
+
+    .system-overview {
+        padding-left: 0;
+        padding-right: 0;
+    }
+
+    .hero-card {
+        max-width: 500px;
+    }
+
+    #leg3d-container {
+        min-height: 540px;
+    }
+}
+
+
+/* =========================================================
+   TABLET ADJUSTMENTS
+========================================================= */
+
+@media (max-width: 900px) {
+
+    .system-overview {
+        padding: 55px 20px;
+    }
+
+    .system-overview-grid {
+        grid-template-columns:
+            repeat(2, minmax(0, 1fr));
+    }
+
+    .system-flow-steps {
+        grid-template-columns:
+            repeat(3, minmax(0, 1fr));
+    }
+
+    .leg-guide-grid {
+        grid-template-columns:
+            repeat(3, minmax(0, 1fr));
+    }
+}
+
+
+/* =========================================================
+   MOBILE ADJUSTMENTS
+========================================================= */
+
+@media (max-width: 600px) {
+
+    .system-overview {
+        padding: 45px 16px;
+    }
+
+    .system-overview-header {
+        margin-bottom: 28px;
+    }
+
+    .system-overview-header h2 {
+        font-size: 1.9rem;
+    }
+
+    .system-overview-header p {
+        font-size: 0.84rem;
+    }
+
+    .system-overview-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .system-overview-card {
+        padding: 20px;
+    }
+
+    .system-flow {
+        margin-top: 35px;
+    }
+
+    .system-flow-steps {
+        grid-template-columns:
+            repeat(2, minmax(0, 1fr));
+    }
+
+    .system-flow-step {
+        padding: 17px 12px;
+    }
+
+    .leg-guide {
+        margin-top: 35px;
+
+        padding: 19px;
+
+        border-radius: 18px;
+    }
+
+    .leg-guide-grid {
+        grid-template-columns:
+            repeat(2, minmax(0, 1fr));
+    }
+
+    .leg-guide-item {
+        min-height: 100px;
+    }
+}
+
+
+/* =========================================================
+   VERY SMALL MOBILE SCREENS
+========================================================= */
+
+@media (max-width: 380px) {
+
+    .nav-container {
+        padding: 0 10px;
+    }
+
+    .nav-links {
+        max-width: 50vw;
+    }
+
+    .hero h1 {
+        font-size: 2rem;
+    }
+
+    .hero-stat strong {
+        font-size: 1rem;
+    }
+
+    .leg-guide-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .system-flow-steps {
+        grid-template-columns: 1fr;
+    }
+
+    .about-highlights {
+        grid-template-columns: 1fr;
+    }
+}
+
+/* =========================================================
+   TELE-REHAB AI ASSISTANT
+   PART 6
+========================================================= */
+
+
+/* =========================================================
+   AI SECTION
+========================================================= */
+
+#tele-rehab-ai {
+    width: 100%;
+    max-width: 1600px;
+
+    margin: 30px auto 50px;
+
+    padding: 0 20px;
+
+    box-sizing: border-box;
+}
+
+
+/* =========================================================
+   AI SECTION HEADER
+========================================================= */
+
+#tele-rehab-ai .ai-section-header {
+    max-width: 900px;
+
+    margin: 0 auto 28px;
+
+    text-align: center;
+}
+
+#tele-rehab-ai .ai-section-header h2 {
+    margin-bottom: 10px;
+
+    color: var(--text-dark);
+
+    font-size: clamp(1.8rem, 4vw, 2.5rem);
+
+    line-height: 1.2;
+
+    font-weight: 800;
+}
+
+#tele-rehab-ai .ai-section-header p {
+    max-width: 760px;
+
+    margin: 0 auto;
+
+    color: var(--text-light);
+
+    font-size: 0.86rem;
+
+    line-height: 1.8;
+}
+
+
+/* =========================================================
+   AI APP CONTAINER
+========================================================= */
+
+.ai-app-container {
+    width: 100%;
+
+    max-width: 1600px;
+
+    height: 850px;
+
+    margin: 0 auto;
+
+    overflow: hidden;
+
+    border: 1px solid var(--border-soft);
+
+    border-radius: 24px;
+
+    background: #FFFFFF;
+
+    box-shadow:
+        0 12px 35px rgba(11, 111, 164, 0.10);
+}
+
+
+/* =========================================================
+   NEW AI APPLICATION IFRAME
+========================================================= */
+
+#tele-rehab-ai-frame {
+    display: block;
+
+    width: 100%;
+
+    height: 100%;
+
+    min-height: 850px;
+
+    border: none;
+
+    margin: 0;
+
+    padding: 0;
+
+    background: #FFFFFF;
+}
+
+
+/* =========================================================
+   AI INFORMATION / DISCLAIMER
+========================================================= */
+
+.ai-disclaimer {
+    max-width: 1000px;
+
+    margin: 20px auto 0;
+
+    padding: 13px 16px;
+
+    border: 1px solid var(--border-soft);
+
+    border-radius: 12px;
+
+    background: #F8FCFD;
+
+    color: var(--text-light);
+
+    text-align: center;
+
+    font-size: 0.68rem;
+
+    line-height: 1.65;
+}
+
+
+/* =========================================================
+   AI RESPONSIVE - TABLET
+========================================================= */
+
+@media (max-width: 900px) {
+
+    #tele-rehab-ai {
+        padding: 0 16px;
+
+        margin-top: 25px;
+    }
+
+    #tele-rehab-ai .ai-section-header {
+        margin-bottom: 23px;
+    }
+
+    #tele-rehab-ai .ai-section-header h2 {
+        font-size: 2rem;
+    }
+
+    #tele-rehab-ai .ai-section-header p {
+        font-size: 0.82rem;
+    }
+
+    .ai-app-container {
+        height: 820px;
+
+        border-radius: 20px;
+    }
+
+    #tele-rehab-ai-frame {
+        min-height: 820px;
+    }
+}
+
+
+/* =========================================================
+   AI RESPONSIVE - MOBILE
+========================================================= */
+
+@media (max-width: 600px) {
+
+    #tele-rehab-ai {
+        width: 100%;
+
+        margin: 20px auto 35px;
+
+        padding: 0 10px;
+    }
+
+    #tele-rehab-ai .ai-section-header {
+        margin-bottom: 20px;
+    }
+
+    #tele-rehab-ai .ai-section-header h2 {
+        font-size: 1.75rem;
+
+        line-height: 1.25;
+    }
+
+    #tele-rehab-ai .ai-section-header p {
+        font-size: 0.78rem;
+
+        line-height: 1.7;
+    }
+
+    .ai-app-container {
+        width: 100%;
+
+        height: 780px;
+
+        min-height: 780px;
+
+        border-radius: 18px;
+    }
+
+    #tele-rehab-ai-frame {
+        width: 100%;
+
+        height: 100%;
+
+        min-height: 780px;
+    }
+
+    .ai-disclaimer {
+        margin-top: 15px;
+
+        padding: 11px 13px;
+
+        font-size: 0.64rem;
+    }
+}
+
+
+/* =========================================================
+   AI RESPONSIVE - VERY SMALL MOBILE
+========================================================= */
+
+@media (max-width: 380px) {
+
+    #tele-rehab-ai {
+        padding: 0 8px;
+    }
+
+    #tele-rehab-ai .ai-section-header h2 {
+        font-size: 1.55rem;
+    }
+
+    #tele-rehab-ai .ai-section-header p {
+        font-size: 0.74rem;
+    }
+
+    .ai-app-container {
+        height: 720px;
+
+        min-height: 720px;
+
+        border-radius: 15px;
+    }
+
+    #tele-rehab-ai-frame {
+        min-height: 720px;
+    }
+}
+
+
+/* =========================================================
+   AI PRINT / ACCESSIBILITY SUPPORT
+========================================================= */
+
+@media (prefers-reduced-motion: reduce) {
+
+    #tele-rehab-ai * {
+        scroll-behavior: auto;
+    }
+}
+
+/* =========================================================
+   AI NAVIGATION SUPPORT
+   PART 7
+========================================================= */
+
+
+/* =========================================================
+   AI NAVIGATION LINK
+========================================================= */
+
+.nav-links a[href="#tele-rehab-ai"] {
+    position: relative;
+
+    transition:
+        color 0.2s ease,
+        background-color 0.2s ease;
+}
+
+
+/* =========================================================
+   AI NAVIGATION HOVER
+========================================================= */
+
+.nav-links a[href="#tele-rehab-ai"]:hover {
+    color: var(--primary-blue);
+}
+
+
+/* =========================================================
+   AI NAVIGATION ACTIVE STATE
+========================================================= */
+
+.nav-links a.ai-active {
+    color: var(--primary-blue);
+
+    font-weight: 800;
+}
+
+
+/* =========================================================
+   AI ACCESS BUTTON
+========================================================= */
+
+.ai-access-button {
+    display: inline-flex;
+
+    align-items: center;
+
+    justify-content: center;
+
+    gap: 8px;
+
+    min-height: 42px;
+
+    padding: 10px 18px;
+
+    border: 1px solid #B9DDE9;
+
+    border-radius: 12px;
+
+    background: #EAF7FA;
+
+    color: var(--primary-blue);
+
+    text-decoration: none;
+
+    font-size: 0.78rem;
+
+    font-weight: 800;
+
+    cursor: pointer;
+
+    transition:
+        transform 0.2s ease,
+        background-color 0.2s ease,
+        border-color 0.2s ease,
+        box-shadow 0.2s ease;
+}
+
+
+/* =========================================================
+   AI ACCESS BUTTON HOVER
+========================================================= */
+
+.ai-access-button:hover {
+    transform: translateY(-2px);
+
+    border-color: #9CCEDC;
+
+    background: #E0F3F7;
+
+    box-shadow:
+        0 7px 18px rgba(11, 111, 164, 0.10);
+}
+
+
+/* =========================================================
+   AI ACCESS BUTTON ACTIVE
+========================================================= */
+
+.ai-access-button:active {
+    transform: translateY(0);
+}
+
+
+/* =========================================================
+   AI BUTTON ICON
+========================================================= */
+
+.ai-access-button .ai-button-icon {
+    width: 28px;
+    height: 28px;
+
+    display: inline-flex;
+
+    align-items: center;
+    justify-content: center;
+
+    border-radius: 8px;
+
+    background: #FFFFFF;
+
+    color: var(--primary-blue);
+
+    font-size: 0.75rem;
+
+    font-weight: 800;
+}
+
+
+/* =========================================================
+   AI QUICK ACCESS AREA
+========================================================= */
+
+.ai-quick-access {
+    display: flex;
+
+    align-items: center;
+
+    justify-content: center;
+
+    flex-wrap: wrap;
+
+    gap: 12px;
+
+    width: 100%;
+
+    margin: 25px auto 0;
+}
+
+
+/* =========================================================
+   AI QUICK ACCESS TEXT
+========================================================= */
+
+.ai-quick-access p {
+    margin: 0;
+
+    color: var(--text-light);
+
+    font-size: 0.72rem;
+
+    line-height: 1.5;
+}
+
+
+/* =========================================================
+   AI QUICK ACCESS MOBILE
+========================================================= */
+
+@media (max-width: 600px) {
+
+    .ai-access-button {
+        width: 100%;
+
+        min-height: 44px;
+
+        padding: 11px 16px;
+
+        font-size: 0.76rem;
+    }
+
+    .ai-quick-access {
+        flex-direction: column;
+
+        gap: 9px;
+
+        margin-top: 20px;
+    }
+
+    .ai-quick-access p {
+        text-align: center;
+
+        font-size: 0.68rem;
+    }
+}
+
+
+/* =========================================================
+   AI SECTION SCROLL POSITION
+========================================================= */
+
+html {
+    scroll-padding-top: 80px;
+}
+
+
+/* =========================================================
+   AI SECTION FOCUS SUPPORT
+========================================================= */
+
+#tele-rehab-ai:focus {
+    outline: none;
+}
+
+
+/* =========================================================
+   AI IFRAME FOCUS SUPPORT
+========================================================= */
+
+#tele-rehab-ai-frame:focus {
+    outline: none;
+}
+
+
+/* =========================================================
+   AI APP SAFETY AGAINST HORIZONTAL OVERFLOW
+========================================================= */
+
+#tele-rehab-ai,
+.ai-app-container {
+    overflow-x: hidden;
+}
+
+
+/* =========================================================
+   AI SECTION BOX SIZING
+========================================================= */
+
+#tele-rehab-ai *,
+#tele-rehab-ai *::before,
+#tele-rehab-ai *::after {
+    box-sizing: border-box;
+}
+
+/* =========================================================
+   AI FINAL RESPONSIVE & DISPLAY SUPPORT
+   PART 8
+========================================================= */
+
+
+/* =========================================================
+   AI SECTION DISPLAY
+========================================================= */
+
+#tele-rehab-ai {
+    display: block;
+
+    position: relative;
+
+    isolation: isolate;
+}
+
+
+/* =========================================================
+   AI APPLICATION FRAME
+========================================================= */
+
+.ai-app-container {
+    position: relative;
+
+    isolation: isolate;
+
+    contain: layout paint;
+}
+
+
+/* =========================================================
+   PREVENT IFRAME SCROLLBAR CONFLICT
+========================================================= */
+
+#tele-rehab-ai-frame {
+    overflow: hidden;
+
+    vertical-align: top;
+}
+
+
+/* =========================================================
+   AI SECTION WHEN SCREEN IS SHORT
+========================================================= */
+
+@media (max-height: 800px) and (min-width: 901px) {
+
+    .ai-app-container {
+        height: 760px;
+    }
+
+    #tele-rehab-ai-frame {
+        min-height: 760px;
+    }
+}
+
+
+/* =========================================================
+   TABLET LANDSCAPE
+========================================================= */
+
+@media (min-width: 601px) and (max-width: 1100px) {
+
+    #tele-rehab-ai {
+        padding-left: 15px;
+
+        padding-right: 15px;
+    }
+
+    .ai-app-container {
+        height: 800px;
+
+        border-radius: 20px;
+    }
+
+    #tele-rehab-ai-frame {
+        min-height: 800px;
+    }
+}
+
+
+/* =========================================================
+   MOBILE LANDSCAPE
+========================================================= */
+
+@media (max-width: 600px) and (orientation: landscape) {
+
+    .ai-app-container {
+        height: 650px;
+
+        min-height: 650px;
+    }
+
+    #tele-rehab-ai-frame {
+        min-height: 650px;
+    }
+}
+
+
+/* =========================================================
+   MOBILE PORTRAIT
+========================================================= */
+
+@media (max-width: 600px) and (orientation: portrait) {
+
+    .ai-app-container {
+        height: 780px;
+
+        min-height: 780px;
+    }
+
+    #tele-rehab-ai-frame {
+        min-height: 780px;
+    }
+}
+
+
+/* =========================================================
+   VERY SMALL DEVICES
+========================================================= */
+
+@media (max-width: 360px) {
+
+    #tele-rehab-ai {
+        padding-left: 6px;
+
+        padding-right: 6px;
+    }
+
+    .ai-app-container {
+        height: 700px;
+
+        min-height: 700px;
+
+        border-radius: 14px;
+    }
+
+    #tele-rehab-ai-frame {
+        min-height: 700px;
+    }
+}
+
+
+/* =========================================================
+   LARGE DESKTOP
+========================================================= */
+
+@media (min-width: 1600px) {
+
+    #tele-rehab-ai {
+        max-width: 1700px;
+    }
+
+    .ai-app-container {
+        max-width: 1700px;
+
+        height: 900px;
+    }
+
+    #tele-rehab-ai-frame {
+        min-height: 900px;
+    }
+}
+
+
+/* =========================================================
+   AI SECTION PRINT BEHAVIOR
+========================================================= */
+
+@media print {
+
+    #tele-rehab-ai {
+        margin: 20px 0;
+
+        padding: 0;
+    }
+
+    .ai-app-container {
+        height: auto;
+
+        min-height: 0;
+
+        border: 1px solid #CCCCCC;
+
+        box-shadow: none;
+    }
+
+    #tele-rehab-ai-frame {
+        height: 900px;
+
+        min-height: 900px;
+    }
+}
+
+/* =========================================================
+   AI FINAL VISUAL STATES
+   PART 9
+========================================================= */
+
+
+/* =========================================================
+   AI LOADING STATE
+========================================================= */
+
+.ai-loading {
+    width: 100%;
+
+    min-height: 180px;
+
+    display: flex;
+
+    align-items: center;
+
+    justify-content: center;
+
+    padding: 25px;
+
+    color: var(--text-light);
+
+    text-align: center;
+
+    font-size: 0.78rem;
+
+    line-height: 1.6;
+}
+
+
+/* =========================================================
+   AI LOADING INDICATOR
+========================================================= */
+
+.ai-loading-indicator {
+    width: 32px;
+    height: 32px;
+
+    margin: 0 auto 12px;
+
+    border: 3px solid #DCECF3;
+
+    border-top-color: var(--primary-blue);
+
+    border-radius: 50%;
+
+    animation: aiLoadingSpin 0.9s linear infinite;
+}
+
+
+/* =========================================================
+   AI LOADING ANIMATION
+========================================================= */
+
+@keyframes aiLoadingSpin {
+
+    from {
+        transform: rotate(0deg);
+    }
+
+    to {
+        transform: rotate(360deg);
+    }
+}
+
+
+/* =========================================================
+   AI CONNECTION MESSAGE
+========================================================= */
+
+.ai-connection-message {
+    width: 100%;
+
+    max-width: 700px;
+
+    margin: 20px auto;
+
+    padding: 15px 18px;
+
+    border: 1px solid var(--border-soft);
+
+    border-radius: 12px;
+
+    background: #F8FCFD;
+
+    color: var(--text-light);
+
+    text-align: center;
+
+    font-size: 0.72rem;
+
+    line-height: 1.65;
+}
+
+
+/* =========================================================
+   AI SUCCESS MESSAGE
+========================================================= */
+
+.ai-connection-message.success {
+    border-color: #D5EBDD;
+
+    background: #F3FBF6;
+
+    color: #3E8056;
+}
+
+
+/* =========================================================
+   AI WARNING MESSAGE
+========================================================= */
+
+.ai-connection-message.warning {
+    border-color: #E9DFC4;
+
+    background: #FFFCF4;
+
+    color: #806B37;
+}
+
+
+/* =========================================================
+   AI ERROR MESSAGE
+========================================================= */
+
+.ai-connection-message.error {
+    border-color: #E8D2D2;
+
+    background: #FFF8F8;
+
+    color: #9A4E4E;
+}
+
+
+/* =========================================================
+   AI FRAME FALLBACK
+========================================================= */
+
+.ai-frame-fallback {
+    width: 100%;
+
+    min-height: 300px;
+
+    display: flex;
+
+    align-items: center;
+
+    justify-content: center;
+
+    padding: 30px;
+
+    background: #F8FCFD;
+
+    color: var(--text-light);
+
+    text-align: center;
+
+    font-size: 0.8rem;
+
+    line-height: 1.7;
+}
+
+
+/* =========================================================
+   AI FRAME FALLBACK CONTENT
+========================================================= */
+
+.ai-frame-fallback-content {
+    width: 100%;
+
+    max-width: 600px;
+
+    padding: 25px;
+
+    border: 1px solid var(--border-soft);
+
+    border-radius: 16px;
+
+    background: #FFFFFF;
+
+    box-shadow:
+        0 8px 25px rgba(22, 50, 79, 0.05);
+}
+
+
+/* =========================================================
+   AI FRAME FALLBACK HEADING
+========================================================= */
+
+.ai-frame-fallback-content h3 {
+    margin-bottom: 8px;
+
+    color: var(--text-dark);
+
+    font-size: 1rem;
+
+    font-weight: 800;
+}
+
+
+/* =========================================================
+   AI FRAME FALLBACK TEXT
+========================================================= */
+
+.ai-frame-fallback-content p {
+    margin-bottom: 0;
+
+    color: var(--text-light);
+
+    font-size: 0.72rem;
+
+    line-height: 1.7;
+}
+
+
+/* =========================================================
+   AI BUTTON FOCUS
+========================================================= */
+
+.ai-access-button:focus-visible {
+    outline: 3px solid rgba(11, 111, 164, 0.20);
+
+    outline-offset: 2px;
+}
+
+
+/* =========================================================
+   AI NAVIGATION FOCUS
+========================================================= */
+
+.nav-links a[href="#tele-rehab-ai"]:focus-visible {
+    outline: 2px solid rgba(11, 111, 164, 0.25);
+
+    outline-offset: 4px;
+
+    border-radius: 5px;
+}
+
+
+/* =========================================================
+   REDUCED MOTION FOR AI LOADER
+========================================================= */
+
+@media (prefers-reduced-motion: reduce) {
+
+    .ai-loading-indicator {
+        animation: none;
+    }
+
+    .ai-access-button {
+        transition: none;
+    }
+}
+
+/* =========================================================
+   FINAL WEBSITE COMPATIBILITY
+   PART 10
+========================================================= */
+
+
+/* =========================================================
+   GENERAL SECTION VISIBILITY
+========================================================= */
+
+main > section {
+    width: 100%;
+}
+
+
+/* =========================================================
+   AI SECTION SAFETY
+========================================================= */
+
+#tele-rehab-ai {
+    position: relative;
+
+    z-index: 1;
+
+    clear: both;
+}
+
+
+/* =========================================================
+   AI CONTAINER SAFETY
+========================================================= */
+
+.ai-app-container {
+    position: relative;
+
+    z-index: 1;
+
+    width: 100%;
+
+    max-width: 100%;
+
+    box-sizing: border-box;
+}
+
+
+/* =========================================================
+   IFRAME SAFETY
+========================================================= */
+
+#tele-rehab-ai-frame {
+    position: relative;
+
+    z-index: 1;
+
+    display: block;
+
+    width: 100%;
+
+    border: 0;
+
+    outline: 0;
+
+    box-sizing: border-box;
+}
+
+
+/* =========================================================
+   PREVENT AI SECTION FROM AFFECTING FOOTER
+========================================================= */
+
+#tele-rehab-ai::after {
+    content: "";
+
+    display: block;
+
+    clear: both;
+}
+
+
+/* =========================================================
+   GENERAL IMAGE SAFETY
+========================================================= */
+
+img {
+    max-width: 100%;
+
+    height: auto;
+}
+
+
+/* =========================================================
+   BUTTON TEXT SAFETY
+========================================================= */
+
+button {
+    font-family: inherit;
+
+    -webkit-font-smoothing: antialiased;
+}
+
+
+/* =========================================================
+   LINK SAFETY
+========================================================= */
+
+a {
+    -webkit-tap-highlight-color: transparent;
+}
+
+
+/* =========================================================
+   MOBILE BODY SAFETY
+========================================================= */
+
+@media (max-width: 600px) {
+
+    body {
+        width: 100%;
+
+        overflow-x: hidden;
+    }
+
+    main {
+        width: 100%;
+
+        overflow-x: hidden;
+    }
+}
+
+
+/* =========================================================
+   TABLET BODY SAFETY
+========================================================= */
+
+@media (min-width: 601px) and (max-width: 900px) {
+
+    body {
+        overflow-x: hidden;
+    }
+
+    main {
+        width: 100%;
+    }
+}
+
+
+/* =========================================================
+   DESKTOP BODY SAFETY
+========================================================= */
+
+@media (min-width: 901px) {
+
+    main {
+        width: 100%;
+    }
+}
+
+
+/* =========================================================
+   FINAL AI MOBILE HEIGHT
+========================================================= */
+
+@media (max-width: 480px) {
+
+    .ai-app-container {
+        height: 760px;
+
+        min-height: 760px;
+    }
+
+    #tele-rehab-ai-frame {
+        height: 760px;
+
+        min-height: 760px;
+    }
+}
+
+
+/* =========================================================
+   FINAL VERY SMALL SCREEN HEIGHT
+========================================================= */
+
+@media (max-width: 360px) {
+
+    .ai-app-container {
+        height: 680px;
+
+        min-height: 680px;
+    }
+
+    #tele-rehab-ai-frame {
+        height: 680px;
+
+        min-height: 680px;
+    }
+}

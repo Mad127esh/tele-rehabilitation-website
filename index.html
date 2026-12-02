@@ -1,0 +1,700 @@
+
+<!DOCTYPE html>
+<html>
+
+<head>
+    <title>RehabCare</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <nav>
+        <h2>RehabCare</h2>
+
+        <div>
+            <a href="#" onclick="goHome()">Home</a>
+            <a href="#" onclick="openLegHealth()">Leg Health</a>
+            <a href="#" onclick="openHapticMotor()">Haptic Motor</a>
+            <a href="#" onclick="openTeleRehabAI()">AI Assistant</a>
+            <a href="#" onclick="openAbout()">About</a>
+        </div>
+    </nav>
+
+    <main>
+
+        <section class="hero">
+            <h1>Better Recovery Starts With Care</h1>
+
+            <p>
+                Smart rehabilitation support for better leg health,
+                pain relief and recovery.
+            </p>
+        </section>
+
+
+        <section class="features">
+
+            <div class="card" onclick="openLegHealth()">
+                <h2>🦵 Leg Health</h2>
+                <p>
+                    Learn about common leg problems, symptoms, prevention,
+                    exercises, nutrition and healthy leg care.
+                </p>
+            </div>
+
+            <div class="card" onclick="openHapticMotor()">
+                <h2>📳 Haptic Vibration Motor</h2>
+                <p>
+                    Explore the wearable haptic system and control
+                    vibration intensity, duration and patterns.
+                </p>
+            </div>
+
+        </section>
+
+
+        <!-- ========================================
+             LEG HEALTH
+        ======================================== -->
+
+        <section id="leg-health" class="content-section">
+
+            <h1>Leg Health</h1>
+
+            <p class="leg-instruction">
+                Rotate and zoom the 3D leg, then click on a leg area
+                to explore health information.
+            </p>
+
+            <p>
+                Explore common leg problems, symptoms, prevention,
+                exercises and healthy care through the interactive 3D model.
+            </p>
+
+
+            <!-- 3D Leg Model -->
+            <div id="leg3d">
+                <div class="model-loading">
+                    <div class="loading-spinner"></div>
+                    <p>Loading 3D leg model...</p>
+                </div>
+            </div>
+
+            <div class="viewer-tip">
+
+                <div class="tip-item">
+                    <span>🖱️</span>
+                    <strong>Drag</strong>
+                    <small>Rotate the leg</small>
+                </div>
+
+                <div class="tip-item">
+                    <span>🔍</span>
+                    <strong>Zoom</strong>
+                    <small>Scroll or use the buttons</small>
+                </div>
+
+                <div class="tip-item">
+                    <span>👆</span>
+                    <strong>Click</strong>
+                    <small>Select a leg area</small>
+                </div>
+
+            </div>
+
+            <div class="leg-controls">
+
+                <button id="reset-leg-view">
+                    🔄 Reset View
+                </button>
+
+                <button id="zoom-in-leg">
+                    ➕ Zoom In
+                </button>
+
+                <button id="zoom-out-leg">
+                    ➖ Zoom Out
+                </button>
+
+            </div>
+
+            <div id="leg-info">
+                <h2>Select a leg part</h2>
+                <p>
+                    Click the Thigh, Knee, Calf, Ankle or Foot on the 3D model.
+                </p>
+            </div>
+
+            <div class="leg-area-heading">
+
+                <h2>Select a Leg Area</h2>
+
+                <p>
+                    Select a leg area below to explore common problems,
+                    care, prevention and healthy practices.
+                </p>
+
+            </div>
+
+            <div class="leg-parts">
+
+                <div class="part-card" onclick="window.showLegInformation('Thigh')">
+                    <h2>Thigh</h2>
+                    <p>
+                        Explore common thigh problems, symptoms, care and prevention.
+                    </p>
+                </div>
+
+                <div class="part-card" onclick="window.showLegInformation('Knee')">
+                    <h2>Knee</h2>
+                    <p>
+                        Explore common knee problems, symptoms, exercises and care.
+                    </p>
+                </div>
+
+                <div class="part-card" onclick="window.showLegInformation('Calf')">
+                    <h2>Calf</h2>
+                    <p>
+                        Learn about calf pain, cramps, prevention and healthy care.
+                    </p>
+                </div>
+
+                <div class="part-card" onclick="window.showLegInformation('Ankle')">
+                    <h2>Ankle</h2>
+                    <p>
+                        Explore common ankle problems, prevention and basic care.
+                    </p>
+                </div>
+
+                <div class="part-card" onclick="window.showLegInformation('Foot')">
+                    <h2>Foot</h2>
+                    <p>
+                        Explore common foot problems, prevention and healthy care.
+                    </p>
+                </div>
+
+            </div>
+
+            <button class="section-home-button" onclick="goHome()" aria-label="Back to Home">
+                ← Home Page
+            </button>
+
+            <div class="health-disclaimer">
+                <strong>Important:</strong>
+                This website provides general educational information about leg health.
+                It is not intended to diagnose or treat medical conditions.
+                If you have persistent or severe symptoms, consult a qualified healthcare professional.
+            </div>
+
+        </section>
+
+
+        <!-- ========================================
+             HAPTIC VIBRATION MOTOR
+        ======================================== -->
+
+        <section id="haptic-motor" class="content-section">
+
+            <div class="haptic-header">
+                <h1>Haptic Vibration Motor</h1>
+                <p>
+                    Configure vibration settings for the wearable rehabilitation system.
+                </p>
+            </div>
+
+            <p>
+                Control the wearable vibration system by adjusting
+                intensity, duration and vibration pattern.
+            </p>
+
+            <div class="haptic-container">
+
+                <div class="haptic-card">
+                    <h2>🔵 Device Connection</h2>
+                    <p>
+                        Choose the communication method for connecting the
+                        future rehabilitation hardware.
+                    </p>
+
+                    <div class="connection-options">
+                        <button type="button" id="bluetooth-option">Bluetooth</button>
+                        <button type="button" id="wifi-option">Wi-Fi</button>
+                    </div>
+
+                    <button class="connect-button">
+                        Connect Device
+                    </button>
+
+                    <p id="connection-status" class="connection-status">
+                        ⚪ No connection method selected
+                    </p>
+                </div>
+
+                <div class="haptic-card">
+                    <h2>📳 Motor Control</h2>
+                    <p>
+                        Adjust the vibration intensity, duration and pattern
+                        for the wearable system.
+                    </p>
+
+                    <label>Intensity</label>
+
+                    <select id="intensity">
+                        <option value="gentle">Gentle</option>
+                        <option value="medium">Medium</option>
+                        <option value="strong">Strong</option>
+                    </select>
+
+                    <p class="setting-help">
+                        Choose how strong the vibration should be.
+                    </p>
+
+                    <p class="control-hint">
+                        Gentle = low vibration &nbsp; | &nbsp;
+                        Medium = moderate vibration &nbsp; | &nbsp;
+                        Strong = higher vibration
+                    </p>
+
+                    <label>Duration</label>
+
+                    <select id="duration">
+                        <option value="5">5 seconds</option>
+                        <option value="10">10 seconds</option>
+                        <option value="30">30 seconds</option>
+                        <option value="custom">Custom</option>
+                    </select>
+
+                    <p class="setting-help">
+                        Choose how long the vibration should run.
+                    </p>
+
+                    <div id="custom-duration" class="custom-duration">
+                        <label for="custom-duration-value">Enter custom time</label>
+
+                        <div class="custom-time-input">
+                            <input
+                                type="number"
+                                id="custom-duration-value"
+                                min="1"
+                                max="60"
+                                placeholder="1–60"
+                            >
+                            <span>seconds</span>
+                        </div>
+                    </div>
+
+                    <label>Pattern</label>
+
+                    <select id="pattern">
+                        <option value="continuous">Continuous</option>
+                        <option value="pulse">Pulse</option>
+                        <option value="slow-pulse">Slow Pulse</option>
+                    </select>
+
+                    <p class="setting-help">
+                        Choose how the vibration should operate.
+                    </p>
+
+                    <p class="control-hint">
+                        Continuous = steady vibration &nbsp; | &nbsp;
+                        Pulse = repeated vibration &nbsp; | &nbsp;
+                        Slow Pulse = slower repeated vibration
+                    </p>
+
+                    <button id="start-vibration" class="start-vibration">
+                        START VIBRATION
+                    </button>
+
+                    <p id="vibration-status" class="vibration-status"></p>
+
+                    <div id="selected-settings" class="selected-settings"></div>
+
+                    <button id="stop-vibration" class="stop-vibration">
+                        STOP VIBRATION
+                    </button>
+
+                </div>
+
+            </div>
+
+            <button class="section-home-button" onclick="goHome()" aria-label="Back to Home">
+                ← Home page 
+            </button>
+
+            <div class="haptic-info">
+                <h2>How the System Works</h2>
+
+                <div class="haptic-flow">
+
+                    <div class="haptic-step">
+                        <span>1</span>
+                        <h3>Choose Settings</h3>
+                        <p>
+                            Select intensity, duration and vibration pattern.
+                        </p>
+                    </div>
+
+                    <div class="haptic-step">
+                        <span>2</span>
+                        <h3>Connect Device</h3>
+                        <p>
+                            The website will communicate with the rehabilitation hardware.
+                        </p>
+                    </div>
+
+                    <div class="haptic-step">
+                        <span>3</span>
+                        <h3>Vibration Output</h3>
+                        <p>
+                            The connected motor provides the selected vibration pattern.
+                        </p>
+                    </div>
+
+                </div>
+            </div>
+
+        </section>
+
+
+        <!-- ========================================
+             NEW TELE-REHAB AI
+        ======================================== -->
+
+        <section id="tele-rehab-ai" class="content-section">
+
+            <div class="ai-section-header">
+
+                <div class="ai-title-area">
+
+                    <div class="ai-icon">
+                        ✦
+                    </div>
+
+                    <div>
+                        <h1>Tele-Rehab AI</h1>
+
+                        <p>
+                            Health information, image analysis and
+                            rehabilitation safety guidance.
+                        </p>
+                    </div>
+
+                </div>
+
+                <div class="ai-status">
+                    <span class="ai-status-dot"></span>
+                    AI Assistant
+                </div>
+
+            </div>
+
+
+            <div class="ai-introduction">
+
+                <div class="ai-introduction-content">
+
+                    <h2>AI Health Assistant</h2>
+
+                    <p>
+                        Ask questions about leg health, anatomy and
+                        rehabilitation. You can also use the AI assistant
+                        to review supported health information and images.
+                    </p>
+
+                    <div class="ai-capabilities">
+
+                        <div class="ai-capability">
+                            <span>🦵</span>
+                            <div>
+                                <strong>Leg Health</strong>
+                                <small>
+                                    Learn about common leg health concerns.
+                                </small>
+                            </div>
+                        </div>
+
+                        <div class="ai-capability">
+                            <span>🖼️</span>
+                            <div>
+                                <strong>Image Analysis</strong>
+                                <small>
+                                    Upload supported images for educational analysis.
+                                </small>
+                            </div>
+                        </div>
+
+                        <div class="ai-capability">
+                            <span>🛡️</span>
+                            <div>
+                                <strong>Safety Guidance</strong>
+                                <small>
+                                    Identify situations where professional assessment may be appropriate.
+                                </small>
+                            </div>
+                        </div>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+
+            <!--
+                The new AI application runs separately on port 3000.
+                This iframe displays that new AI interface inside the
+                existing Tele-Rehabilitation website.
+            -->
+            <div class="ai-app-container">
+
+                <iframe
+                    id="tele-rehab-ai-frame"
+                    src="http://localhost:3000"
+                    title="Tele-Rehab AI Health Assistant"
+                    loading="lazy"
+                    allow="geolocation; clipboard-read; clipboard-write">
+                </iframe>
+
+            </div>
+
+
+            <div class="ai-disclaimer">
+
+                <strong>Important:</strong>
+
+                <span>
+                    The AI provides general educational health information
+                    and does not provide a medical diagnosis or replace
+                    professional medical assessment.
+                </span>
+
+            </div>
+
+
+            
+
+        </section>
+
+
+        <!-- ========================================
+             ABOUT SECTION
+        ======================================== -->
+
+        <section id="about" class="content-section">
+
+            <button class="section-home-button" onclick="goHome()" aria-label="Back to Home">
+                ← Home Page
+            </button>
+
+            <div class="about-header">
+                <h1>About the System</h1>
+
+                <p>
+                    A student project combining leg health education
+                    with wearable haptic rehabilitation technology.
+                </p>
+            </div>
+
+            <p>
+                The Tele-Rehabilitation System is a student project
+                designed to provide interactive support for leg health
+                and wearable haptic rehabilitation technology.
+            </p>
+
+            <div class="about-container">
+
+                <div class="about-card">
+                    <h2>🦵 Leg Health</h2>
+                    <p>
+                        Explore different areas of the leg using an
+                        interactive 3D model and learn about common
+                        problems, basic care and healthy practices.
+                    </p>
+                </div>
+
+                <div class="about-card">
+                    <h2>📳 Haptic System</h2>
+                    <p>
+                        The system provides a user interface for
+                        controlling a future wearable vibration system
+                        with adjustable intensity, duration and pattern.
+                    </p>
+                </div>
+
+                <div class="about-card">
+                    <h2>💡 Project Goal</h2>
+                    <p>
+                        To combine software, 3D visualization and
+                        wearable technology into an educational
+                        rehabilitation support prototype.
+                    </p>
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- ========================================
+             SYSTEM OVERVIEW
+        ======================================== -->
+
+        <section class="system-overview">
+
+            <h2>System Overview</h2>
+
+            <p class="overview-text">
+                RehabCare combines leg health education, interactive 3D
+                visualization and wearable haptic technology to support
+                rehabilitation awareness and care.
+            </p>
+
+            <div class="overview-items">
+
+                <div class="overview-item">
+                    <span>🦵</span>
+
+                    <h3>Leg Health</h3>
+
+                    <p>
+                        Explore different areas of the leg using an
+                        interactive 3D model.
+                    </p>
+                </div>
+
+                <div class="overview-item">
+                    <span>📊</span>
+
+                    <h3>Health Information</h3>
+
+                    <p>
+                        Learn about common leg problems, prevention,
+                        exercises and general care.
+                    </p>
+                </div>
+
+                <div class="overview-item">
+                    <span>📳</span>
+
+                    <h3>Haptic Technology</h3>
+
+                    <p>
+                        Explore controls designed for a future wearable
+                        vibration system.
+                    </p>
+                </div>
+
+            </div>
+
+            <button class="section-home-button" onclick="goHome()" aria-label="Back to Home">
+                ← Home Page
+            </button>
+
+        </section>
+
+
+        <!-- ========================================
+             HOW THE SYSTEM WORKS
+        ======================================== -->
+
+        <section class="how-it-works">
+
+            <h2>How the System Works</h2>
+
+            <p class="how-description">
+                RehabCare combines interactive health education with
+                a future wearable haptic support system.
+            </p>
+
+            <div class="work-flow">
+
+                <div class="work-step">
+                    <div class="step-number">1</div>
+
+                    <h3>Explore</h3>
+
+                    <p>
+                        Explore the interactive 3D leg model and select
+                        different areas of the leg.
+                    </p>
+                </div>
+
+                <div class="flow-arrow">→</div>
+
+                <div class="work-step">
+                    <div class="step-number">2</div>
+
+                    <h3>Learn</h3>
+
+                    <p>
+                        Learn about common leg problems, prevention,
+                        exercises and general care.
+                    </p>
+                </div>
+
+                <div class="flow-arrow">→</div>
+
+                <div class="work-step">
+                    <div class="step-number">3</div>
+
+                    <h3>Haptic Support</h3>
+
+                    <p>
+                        Configure the haptic control interface for the
+                        future wearable vibration system.
+                    </p>
+                </div>
+
+            </div>
+
+            <button class="section-home-button" onclick="goHome()" aria-label="Back to Home">
+                ← Home Page
+            </button>
+
+        </section>
+
+
+    </main>
+
+
+    <!-- ========================================
+         NEW TELE-REHAB AI FOOTER ACCESS
+    ======================================== -->
+
+    <div class="ai-quick-access">
+
+        <button
+            type="button"
+            onclick="openTeleRehabAI()"
+            aria-label="Open Tele-Rehab AI">
+
+            ✦ Open Tele-Rehab AI
+
+        </button>
+
+    </div>
+
+
+    <!-- Main website JavaScript -->
+    <script type="module" src="script.js"></script>
+
+
+    <footer class="site-footer">
+
+        <h3>RehabCare</h3>
+
+        <p>
+            A student project focused on leg health education
+            and wearable haptic rehabilitation technology.
+        </p>
+
+        <p class="footer-note">
+            © 2026 RehabCare | Student Project
+        </p>
+
+    </footer>
+
+
+</body>
+</html>
